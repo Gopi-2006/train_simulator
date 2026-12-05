@@ -167,6 +167,7 @@ namespace IndianRailSim.UI
 
         public void ShowScreen(MenuScreenState screen)
         {
+            if (sessionManager == null) sessionManager = GameSessionManager.EnsureInstance();
             CurrentScreen = screen;
             SetPanelActive(mainPanel, screen == MenuScreenState.Main);
             SetPanelActive(trainSelectionPanel, screen == MenuScreenState.TrainSelection);
@@ -226,6 +227,7 @@ namespace IndianRailSim.UI
         public void RefreshMainMenuState()
         {
             if (sessionManager == null) sessionManager = GameSessionManager.EnsureInstance();
+            sessionManager.InitializeIfNeeded();
             if (continueButton != null)
                 continueButton.interactable = sessionManager.Career.HasSavedSession;
 
@@ -305,6 +307,7 @@ namespace IndianRailSim.UI
 
         public void SelectRouteIndex(int idx)
         {
+            if (sessionManager == null) sessionManager = GameSessionManager.EnsureInstance();
             if (_routes == null) _routes = RouteCatalog.GetAvailableRoutes();
             if (_routes == null || _routes.Count == 0) return;
             SelectedRouteCardIndex = Mathf.Clamp(idx, 0, _routes.Count - 1);

@@ -159,6 +159,8 @@ namespace IndianRailSim.Editor
 
             // 15 & 11 & 12. Both Routes Load + Pause/Resume + AI Pause Integration + Screenshots
             var r1Scene = EditorSceneManager.OpenScene("Assets/_Project/Scenes/Route_01_Gameplay.unity", OpenSceneMode.Single);
+            bool r1Loaded = r1Scene.IsValid() && r1Scene.name == "Route_01_Gameplay";
+            string r1Name = r1Scene.name;
             var r1Canvas = Object.FindFirstObjectByType<Canvas>();
             var pauseUI = PauseMenuUI.BuildDefaultUI(r1Canvas.transform);
             var resultsUI = MissionResultsUI.BuildDefaultUI(r1Canvas.transform);
@@ -186,8 +188,8 @@ namespace IndianRailSim.Editor
             passed &= t11 && t12;
 
             var r2Scene = EditorSceneManager.OpenScene("Assets/_Project/Scenes/Route_02_Long_10km.unity", OpenSceneMode.Single);
-            bool t15 = r1Scene.IsValid() && r2Scene.IsValid();
-            Debug.Log($"[Stage15Comp Test 15 - Both Route Loading] {(t15 ? "PASS" : "FAIL")} | R1:{r1Scene.name}, R2:{r2Scene.name}");
+            bool t15 = r1Loaded && r2Scene.IsValid() && r2Scene.name == "Route_02_Long_10km";
+            Debug.Log($"[Stage15Comp Test 15 - Both Route Loading] {(t15 ? "PASS" : "FAIL")} | R1:{r1Name}, R2:{r2Scene.name}");
             passed &= t15;
 
             Time.timeScale = 1f;

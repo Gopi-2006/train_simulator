@@ -54,13 +54,13 @@ namespace IndianRailSim.UI
             if (existing != null)
             {
                 Instance = existing;
-                DontDestroyOnLoad(existing.gameObject);
+                if (Application.isPlaying) DontDestroyOnLoad(existing.gameObject);
                 existing.InitializeIfNeeded();
                 return existing;
             }
             var go = new GameObject("GameSessionManager");
             var mgr = go.AddComponent<GameSessionManager>();
-            DontDestroyOnLoad(go);
+            if (Application.isPlaying) DontDestroyOnLoad(go);
             mgr.InitializeIfNeeded();
             return mgr;
         }
@@ -73,7 +73,7 @@ namespace IndianRailSim.UI
                 return;
             }
             Instance = this;
-            DontDestroyOnLoad(gameObject);
+            if (Application.isPlaying) DontDestroyOnLoad(gameObject);
             InitializeIfNeeded();
         }
 
