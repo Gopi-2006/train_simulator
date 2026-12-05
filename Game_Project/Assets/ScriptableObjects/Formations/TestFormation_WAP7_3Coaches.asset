@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd2c28375b7064f4ab2e16ac96166adf, type: 3}
+  m_Name: TestFormation_WAP7_3Coaches
+  m_EditorClassIdentifier: Assembly-CSharp::IndianRailSim.Core.TrainFormationConfig
+  formationName: WAP-7 + 3 LHB Coaches
+  formationType: 0
+  couplerGapMeters: 0.15
+  vehicles:
+  - vehicleConfig: {fileID: 11400000, guid: a775d3aa294d84b44bc3adaa8a3189e6, type: 2}
+    isReversed: 0
+    unitNumberOverride: 30285
+  - vehicleConfig: {fileID: 11400000, guid: eb2b3d1cb1e93bf459c476ee03082cd5, type: 2}
+    isReversed: 0
+    unitNumberOverride: B1
+  - vehicleConfig: {fileID: 11400000, guid: eb2b3d1cb1e93bf459c476ee03082cd5, type: 2}
+    isReversed: 0
+    unitNumberOverride: B2
+  - vehicleConfig: {fileID: 11400000, guid: eb2b3d1cb1e93bf459c476ee03082cd5, type: 2}
+    isReversed: 0
+    unitNumberOverride: B3

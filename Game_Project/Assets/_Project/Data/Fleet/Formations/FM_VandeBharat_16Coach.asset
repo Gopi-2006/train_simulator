@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd2c28375b7064f4ab2e16ac96166adf, type: 3}
+  m_Name: FM_VandeBharat_16Coach
+  m_EditorClassIdentifier: Assembly-CSharp::IndianRailSim.Core.TrainFormationConfig
+  trainId: VB_16C
+  formationName: Vande Bharat 16-Coach EMU
+  formationType: 7
+  powerTypeLabel: 25kV AC Distributed EMU
+  maxSpeedKmh: 160
+  difficulty: 0
+  previewModel: {fileID: 7869446405669378063, guid: 0d4bede261cd6ec46aec4a71f4157174, type: 3}
+  couplerGapMeters: 0.15
+  vehicles:
+  - vehicleConfig: {fileID: 11400000, guid: 25cdf943771719e4e95b6edf5d30e193, type: 2}
+    isReversed: 0
+    unitNumberOverride: VB_01_DTC
+  - vehicleConfig: {fileID: 11400000, guid: 1d92d864ecb805a44bab7290f98a290e, type: 2}
+    isReversed: 0
+    unitNumberOverride: VB_02
+  - vehicleConfig: {fileID: 11400000, guid: bf6a0f062e0a7d64ab0eff5d1dde4ce0, type: 2}
+    isReversed: 0
+    unitNumberOverride: VB_03
+  - vehicleConfig: {fileID: 11400000, guid: 1d92d864ecb805a44bab7290f98a290e, type: 2}
+    isReversed: 0
+    unitNumberOverride: VB_04
+  - vehicleConfig: {fileID: 11400000, guid: bf6a0f062e0a7d64ab0eff5d1dde4ce0, type: 2}
+    isReversed: 0
+    unitNumberOverride: VB_05
+  - vehicleConfig: {fileID: 11400000, guid: 1d92d864ecb805a44bab7290f98a290e, type: 2}
+    isReversed: 0
+    unitNumberOverride: VB_06
+  - vehicleConfig: {fileID: 11400000, guid: bf6a0f062e0a7d64ab0eff5d1dde4ce0, type: 2}
+    isReversed: 0
+    unitNumberOverride: VB_07
+  - vehicleConfig: {fileID: 11400000, guid: 1d92d864ecb805a44bab7290f98a290e, type: 2}
+    isReversed: 0
+    unitNumberOverride: VB_08
+  - vehicleConfig: {fileID: 11400000, guid: bf6a0f062e0a7d64ab0eff5d1dde4ce0, type: 2}
+    isReversed: 0
+    unitNumberOverride: VB_09
+  - vehicleConfig: {fileID: 11400000, guid: 1d92d864ecb805a44bab7290f98a290e, type: 2}
+    isReversed: 0
+    unitNumberOverride: VB_10
+  - vehicleConfig: {fileID: 11400000, guid: bf6a0f062e0a7d64ab0eff5d1dde4ce0, type: 2}
+    isReversed: 0
+    unitNumberOverride: VB_11
+  - vehicleConfig: {fileID: 11400000, guid: 1d92d864ecb805a44bab7290f98a290e, type: 2}
+    isReversed: 0
+    unitNumberOverride: VB_12
+  - vehicleConfig: {fileID: 11400000, guid: bf6a0f062e0a7d64ab0eff5d1dde4ce0, type: 2}
+    isReversed: 0
+    unitNumberOverride: VB_13
+  - vehicleConfig: {fileID: 11400000, guid: 1d92d864ecb805a44bab7290f98a290e, type: 2}
+    isReversed: 0
+    unitNumberOverride: VB_14
+  - vehicleConfig: {fileID: 11400000, guid: bf6a0f062e0a7d64ab0eff5d1dde4ce0, type: 2}
+    isReversed: 0
+    unitNumberOverride: VB_15
+  - vehicleConfig: {fileID: 11400000, guid: 25cdf943771719e4e95b6edf5d30e193, type: 2}
+    isReversed: 1
+    unitNumberOverride: VB_16_DTC

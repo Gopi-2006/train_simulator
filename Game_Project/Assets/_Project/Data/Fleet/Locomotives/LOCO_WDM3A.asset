@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75ad3d7ee94176d49a908ad53bdbf7d9, type: 3}
+  m_Name: LOCO_WDM3A
+  m_EditorClassIdentifier: Assembly-CSharp::IndianRailSim.Core.VehicleConfig
+  vehicleId: WDM3A_01
+  displayName: WDM-3A Diesel-Electric
+  role: 0
+  coachVariant: 0
+  tractionType: 1
+  lengthMeters: 17.13
+  massTons: 112.8
+  wheelRadiusMeters: 0.546
+  maxPowerKw: 2310
+  maxTractiveEffortKn: 304
+  maxSpeedKmh: 120
+  accelerationScale: 0.78
+  maxBrakeForcePerTonKn: 1.1
+  locoIndependentBrakeKn: 150
+  requiresElectrification: 0
+  audioProfileId: Diesel_ALCO
+  hasPantograph: 0
+  hasHeadlights: 1
+  hasDoors: 0
+  prefab: {fileID: 8712984097025936434, guid: b4e4586a260cecd4cbc1873a06791f95, type: 3}
+  hasDedicated3DModel: 1

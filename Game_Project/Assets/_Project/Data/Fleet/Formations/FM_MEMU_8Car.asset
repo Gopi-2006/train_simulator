@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd2c28375b7064f4ab2e16ac96166adf, type: 3}
+  m_Name: FM_MEMU_8Car
+  m_EditorClassIdentifier: Assembly-CSharp::IndianRailSim.Core.TrainFormationConfig
+  trainId: MEMU_8C
+  formationName: 8-Car MEMU Suburban
+  formationType: 4
+  powerTypeLabel: 25kV AC EMU
+  maxSpeedKmh: 105
+  difficulty: 0
+  previewModel: {fileID: 5712618306902304332, guid: d6e133c22fa0af948bbc8b8c4353373c, type: 3}
+  couplerGapMeters: 0.15
+  vehicles:
+  - vehicleConfig: {fileID: 11400000, guid: e1f7cc0cc24bdb84e80392513ebba0a4, type: 2}
+    isReversed: 0
+    unitNumberOverride: 
+  - vehicleConfig: {fileID: 11400000, guid: 9c4aa6c07e8c67a4d80e0d75fe884a86, type: 2}
+    isReversed: 0
+    unitNumberOverride: 
+  - vehicleConfig: {fileID: 11400000, guid: 9c4aa6c07e8c67a4d80e0d75fe884a86, type: 2}
+    isReversed: 0
+    unitNumberOverride: 
+  - vehicleConfig: {fileID: 11400000, guid: e1f7cc0cc24bdb84e80392513ebba0a4, type: 2}
+    isReversed: 0
+    unitNumberOverride: 
+  - vehicleConfig: {fileID: 11400000, guid: 9c4aa6c07e8c67a4d80e0d75fe884a86, type: 2}
+    isReversed: 0
+    unitNumberOverride: 
+  - vehicleConfig: {fileID: 11400000, guid: 9c4aa6c07e8c67a4d80e0d75fe884a86, type: 2}
+    isReversed: 0
+    unitNumberOverride: 
+  - vehicleConfig: {fileID: 11400000, guid: 9c4aa6c07e8c67a4d80e0d75fe884a86, type: 2}
+    isReversed: 0
+    unitNumberOverride: 
+  - vehicleConfig: {fileID: 11400000, guid: e1f7cc0cc24bdb84e80392513ebba0a4, type: 2}
+    isReversed: 1
+    unitNumberOverride: 

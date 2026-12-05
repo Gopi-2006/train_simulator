@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75ad3d7ee94176d49a908ad53bdbf7d9, type: 3}
+  m_Name: MEMU_MotorCoach
+  m_EditorClassIdentifier: Assembly-CSharp::IndianRailSim.Core.VehicleConfig
+  vehicleId: MEMU_MC
+  displayName: MEMU Motor Coach
+  role: 3
+  coachVariant: 8
+  tractionType: 3
+  lengthMeters: 21.34
+  massTons: 54
+  wheelRadiusMeters: 0.4575
+  maxPowerKw: 1150
+  maxTractiveEffortKn: 110
+  maxSpeedKmh: 105
+  accelerationScale: 1.25
+  maxBrakeForcePerTonKn: 1.3
+  locoIndependentBrakeKn: 80
+  requiresElectrification: 1
+  audioProfileId: EMU_MEMU
+  hasPantograph: 1
+  hasHeadlights: 1
+  hasDoors: 1
+  prefab: {fileID: 2187373855331583350, guid: 2585722179fbfa845bbd807653fc0c8f, type: 3}
+  hasDedicated3DModel: 1

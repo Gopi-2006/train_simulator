@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Project/Scenes/MainMenu.unity
+    guid: 5ebf873d19d833444be4829ea8e107eb
+  - enabled: 1
+    path: Assets/_Project/Scenes/Route_01_Gameplay.unity
+    guid: 765dd7ad7fab4844bb32bf0dc069d8fe
+  - enabled: 1
+    path: Assets/_Project/Scenes/Route_02_Long_10km.unity
+    guid: 4c13fa74194e04048ab79f2f43e22adc
+  m_configObjects: {}

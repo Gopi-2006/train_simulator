@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75ad3d7ee94176d49a908ad53bdbf7d9, type: 3}
+  m_Name: VB_DrivingCoach
+  m_EditorClassIdentifier: Assembly-CSharp::IndianRailSim.Core.VehicleConfig
+  vehicleId: VB_DTC
+  displayName: Vande Bharat Driving Trailer
+  role: 1
+  coachVariant: 11
+  tractionType: 2
+  lengthMeters: 23.54
+  massTons: 44
+  wheelRadiusMeters: 0.4575
+  maxPowerKw: 0
+  maxTractiveEffortKn: 0
+  maxSpeedKmh: 160
+  accelerationScale: 1.35
+  maxBrakeForcePerTonKn: 1.4
+  locoIndependentBrakeKn: 90
+  requiresElectrification: 1
+  audioProfileId: VandeBharat_EMU
+  hasPantograph: 0
+  hasHeadlights: 1
+  hasDoors: 1
+  prefab: {fileID: 6338286903112979154, guid: a314e78ddc375e04aa0cdfa84ee14ea6, type: 3}
+  hasDedicated3DModel: 1

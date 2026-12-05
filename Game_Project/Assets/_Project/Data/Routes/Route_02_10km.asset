@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ce345a7c5b134a439f5046f4b7513ae, type: 3}
+  m_Name: Route_02_10km
+  m_EditorClassIdentifier: Assembly-CSharp::IndianRailSim.Route.RouteConfig
+  routeId: ROUTE_02_10KM
+  routeName: Bengaluru Cant. - Krishnarajapuram (10 km Long Corridor)
+  startingStation: Bengaluru Cant. (BNC)
+  destinationStation: Krishnarajapuram (KJM)
+  totalLengthMeters: 10001.967
+  initialSpawnLeadMeters: 320
+  connectedSplineNames: []
+  stationStops:
+  - stationName: Bengaluru Cant.
+    stationCode: BNC
+    platformNumber: 1
+    platformSide: 1
+    stopDistanceMeters: 550
+    stopToleranceMeters: 18
+    dwellTimeSeconds: 8
+    scheduledArrivalMinutes: 0
+    scheduledDepartureMinutes: 1
+  - stationName: Baiyappanahalli
+    stationCode: BYPL
+    platformNumber: 1
+    platformSide: 1
+    stopDistanceMeters: 5050
+    stopToleranceMeters: 18
+    dwellTimeSeconds: 8
+    scheduledArrivalMinutes: 7
+    scheduledDepartureMinutes: 8
+  - stationName: Krishnarajapuram
+    stationCode: KJM
+    platformNumber: 1
+    platformSide: 1
+    stopDistanceMeters: 9750
+    stopToleranceMeters: 18
+    dwellTimeSeconds: 8
+    scheduledArrivalMinutes: 14
+    scheduledDepartureMinutes: 14
+  speedRestrictions: []
+  oheSections: []
+  scoring:
+    baseScore: 1000
+    maxStopAccuracyBonus: 200
+    overspeedPenalty: 50
+    redSignalPenalty: 250
+    emergencyBrakePenalty: 40
+    delayPenaltyPerMinute: 15

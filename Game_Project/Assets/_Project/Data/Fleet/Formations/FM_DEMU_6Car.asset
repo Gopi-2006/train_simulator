@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd2c28375b7064f4ab2e16ac96166adf, type: 3}
+  m_Name: FM_DEMU_6Car
+  m_EditorClassIdentifier: Assembly-CSharp::IndianRailSim.Core.TrainFormationConfig
+  trainId: DEMU_6C
+  formationName: 6-Car DEMU Branchline
+  formationType: 5
+  powerTypeLabel: Diesel-Electric DMU
+  maxSpeedKmh: 100
+  difficulty: 0
+  previewModel: {fileID: 2841178642690765406, guid: e6cab03aa03841c45a7fbf9e5930f45b, type: 3}
+  couplerGapMeters: 0.15
+  vehicles:
+  - vehicleConfig: {fileID: 11400000, guid: f43e6ab3bc114704d9915d7504cccc50, type: 2}
+    isReversed: 0
+    unitNumberOverride: 
+  - vehicleConfig: {fileID: 11400000, guid: 5d59a608a939a0648ae2b793876af27e, type: 2}
+    isReversed: 0
+    unitNumberOverride: 
+  - vehicleConfig: {fileID: 11400000, guid: 5d59a608a939a0648ae2b793876af27e, type: 2}
+    isReversed: 0
+    unitNumberOverride: 
+  - vehicleConfig: {fileID: 11400000, guid: 5d59a608a939a0648ae2b793876af27e, type: 2}
+    isReversed: 0
+    unitNumberOverride: 
+  - vehicleConfig: {fileID: 11400000, guid: 5d59a608a939a0648ae2b793876af27e, type: 2}
+    isReversed: 0
+    unitNumberOverride: 
+  - vehicleConfig: {fileID: 11400000, guid: f43e6ab3bc114704d9915d7504cccc50, type: 2}
+    isReversed: 1
+    unitNumberOverride: 

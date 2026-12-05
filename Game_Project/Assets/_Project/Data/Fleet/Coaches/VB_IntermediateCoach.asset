@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75ad3d7ee94176d49a908ad53bdbf7d9, type: 3}
+  m_Name: VB_IntermediateCoach
+  m_EditorClassIdentifier: Assembly-CSharp::IndianRailSim.Core.VehicleConfig
+  vehicleId: VB_MC
+  displayName: Vande Bharat Motor/Intermediate Coach
+  role: 3
+  coachVariant: 12
+  tractionType: 2
+  lengthMeters: 23.54
+  massTons: 47
+  wheelRadiusMeters: 0.4575
+  maxPowerKw: 1200
+  maxTractiveEffortKn: 95
+  maxSpeedKmh: 160
+  accelerationScale: 1.35
+  maxBrakeForcePerTonKn: 1.4
+  locoIndependentBrakeKn: 0
+  requiresElectrification: 1
+  audioProfileId: VandeBharat_EMU
+  hasPantograph: 1
+  hasHeadlights: 0
+  hasDoors: 1
+  prefab: {fileID: 6334699913011407384, guid: 62933b2d5eeadcc45870084339187309, type: 3}
+  hasDedicated3DModel: 1

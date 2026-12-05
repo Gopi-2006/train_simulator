@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75ad3d7ee94176d49a908ad53bdbf7d9, type: 3}
+  m_Name: LOCO_WAG9
+  m_EditorClassIdentifier: Assembly-CSharp::IndianRailSim.Core.VehicleConfig
+  vehicleId: WAG9_01
+  displayName: WAG-9 Heavy Freight Electric
+  role: 0
+  coachVariant: 0
+  tractionType: 0
+  lengthMeters: 20.56
+  massTons: 135
+  wheelRadiusMeters: 0.546
+  maxPowerKw: 4500
+  maxTractiveEffortKn: 460
+  maxSpeedKmh: 100
+  accelerationScale: 0.82
+  maxBrakeForcePerTonKn: 1.2
+  locoIndependentBrakeKn: 185
+  requiresElectrification: 1
+  audioProfileId: Electric_25kV
+  hasPantograph: 1
+  hasHeadlights: 1
+  hasDoors: 0
+  prefab: {fileID: 7055138060971595043, guid: b8fa9fc2f876cb2458061b6f5c0c3e52, type: 3}
+  hasDedicated3DModel: 1

@@ -1,0 +1,169 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ce345a7c5b134a439f5046f4b7513ae, type: 3}
+  m_Name: Route_01_BNC_KJM
+  m_EditorClassIdentifier: Assembly-CSharp::IndianRailSim.Route.RouteConfig
+  routeId: ROUTE_01_BNC_KJM
+  routeName: Bengaluru Cant. - Krishnarajapuram Express
+  startingStation: Bengaluru Cant. (BNC)
+  destinationStation: Krishnarajapuram (KJM)
+  totalLengthMeters: 1848.5612
+  initialSpawnLeadMeters: 240
+  connectedSplineNames:
+  - Seg_BNC_01
+  - Seg_BNC_02
+  - Seg_BNC_03
+  - Seg_BNC_04
+  - Seg_BNC_05
+  - Seg_BNC_06
+  - Seg_BNC_07
+  - Seg_BNC_08
+  - Seg_BNC_09
+  - Seg_BNC_10
+  - Seg_BNC_11
+  - Seg_BNC_12
+  - Seg_BNC_13
+  - Seg_BNC_14
+  - Seg_BNC_15
+  - Seg_BNC_16
+  - Seg_BNC_17
+  - Seg_BNC_18
+  - Seg_BNC_19
+  - Seg_BNC_20
+  - Seg_BNC_21
+  - Main_Line
+  - Seg_Mid_01
+  - Seg_Mid_02
+  - Seg_Mid_03
+  - Seg_Mid_04
+  - Seg_Mid_05
+  - Seg_Mid_06
+  - Seg_Mid_07
+  - Seg_Mid_08
+  - Seg_Mid_09
+  - Seg_Mid_10
+  - Seg_Curve_R300
+  - Seg_Gradient_1_5pct
+  - Seg_East_01
+  - Seg_East_02
+  - Seg_East_03
+  - Seg_East_04
+  - Seg_East_05
+  - Seg_East_06
+  - Seg_East_07
+  - Seg_East_08
+  - Seg_East_09
+  - Seg_East_10
+  - Seg_East_11
+  - Seg_East_12
+  - Seg_East_13
+  - Seg_East_14
+  - Seg_East_15
+  - Seg_East_16
+  - Seg_East_17
+  - Seg_East_18
+  - Seg_East_19
+  - Seg_East_20
+  - Seg_East_21
+  - Seg_East_22
+  - Seg_East_23
+  - Seg_East_24
+  - Seg_East_25
+  - Seg_East_26
+  - Seg_East_27
+  - Seg_East_28
+  - Seg_East_29
+  - Seg_East_30
+  - Seg_East_31
+  - Seg_East_32
+  - Seg_East_33
+  - Seg_East_34
+  - Seg_East_35
+  - Seg_East_36
+  - Seg_East_37
+  - Seg_East_38
+  - Seg_East_39
+  - Seg_East_40
+  - Seg_East_41
+  - Seg_East_42
+  - Seg_East_43
+  - Seg_East_44
+  - Seg_East_45
+  - Seg_East_46
+  stationStops:
+  - stationName: Bengaluru Cant.
+    stationCode: BNC
+    platformNumber: 1
+    platformSide: 1
+    stopDistanceMeters: 350
+    stopToleranceMeters: 18
+    dwellTimeSeconds: 4
+    scheduledArrivalMinutes: 0
+    scheduledDepartureMinutes: 0.5
+  - stationName: Baiyappanahalli
+    stationCode: BYPL
+    platformNumber: 1
+    platformSide: 1
+    stopDistanceMeters: 1350
+    stopToleranceMeters: 18
+    dwellTimeSeconds: 4
+    scheduledArrivalMinutes: 3
+    scheduledDepartureMinutes: 3.5
+  - stationName: Krishnarajapuram
+    stationCode: KJM
+    platformNumber: 1
+    platformSide: 1
+    stopDistanceMeters: 1760
+    stopToleranceMeters: 18
+    dwellTimeSeconds: 3
+    scheduledArrivalMinutes: 6
+    scheduledDepartureMinutes: 6
+  speedRestrictions:
+  - zoneName: BNC Station Yard
+    startDistanceMeters: 0
+    endDistanceMeters: 420
+    speedLimitKmh: 80
+  - zoneName: R300 Curve
+    startDistanceMeters: 650
+    endDistanceMeters: 735
+    speedLimitKmh: 90
+  - zoneName: BYPL Approach
+    startDistanceMeters: 1150
+    endDistanceMeters: 1450
+    speedLimitKmh: 75
+  - zoneName: KJM Terminal
+    startDistanceMeters: 1550
+    endDistanceMeters: 1900
+    speedLimitKmh: 65
+  oheSections:
+  - sectionId: OHE_BNC
+    sectionType: 0
+    targetSpline: {fileID: 0}
+    startDistanceMeters: 0
+    endDistanceMeters: 600
+  - sectionId: OHE_NEUTRAL
+    sectionType: 1
+    targetSpline: {fileID: 0}
+    startDistanceMeters: 600
+    endDistanceMeters: 640
+  - sectionId: OHE_KJM
+    sectionType: 0
+    targetSpline: {fileID: 0}
+    startDistanceMeters: 640
+    endDistanceMeters: 1900
+  scoring:
+    baseScore: 1000
+    maxStopAccuracyBonus: 200
+    overspeedPenalty: 50
+    redSignalPenalty: 250
+    emergencyBrakePenalty: 40
+    delayPenaltyPerMinute: 15

@@ -1,0 +1,1457 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 7036)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 13372)
+VBCSCompiler prewarm took 28.51 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/respin/6000.6.12f1-9a7125b7478e' branch; Version is '6000.6.12f1 (ab2f669eaf9f) revision 11218790'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Lathish V P" at "2026-12-05T14:43:20.7732436Z"
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 24260 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-05T14:43:20Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 19284, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              c8e76687f53a4387a81f54dff34c72a6
+  Correlation Id:          50d4d5a34fe7a1f450daa08803deb08f
+  External correlation Id: 1561706050213639064
+  Machine Id:              Q4XDepku75wmNbCsV4ig+EUbb3Y=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Lathish V P" (connect: 0.00s, validation: 0.07s, handshake: 0.11s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Lathish V P-notifications" at "2026-12-05T14:43:20.9457763Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469786510625-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.03
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+c:\Users\Lathish V P\Desktop\train simulator\Game_Project
+-executeMethod
+IndianRailSim.Editor.WAP7TrainImporter.ImportAndPrepare
+-logFile
+c:\Users\Lathish V P\Desktop\train simulator\Game_Project\wap7_import.log
+Successfully changed project path to: c:\Users\Lathish V P\Desktop\train simulator\Game_Project
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.32s
+C:/Users/Lathish V P/Desktop/train simulator/Game_Project
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [22532]  Target information:
+
+Player connection [22532]  * "[IP] 172.30.114.145 [Port] 55504 [Flags] 2 [Guid] 1361357623 [EditorId] 1361357623 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-P2P95OPA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [22532] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [22532] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-24960" after 1.0 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/Lathish V P/Desktop/train simulator/Game_ProjectUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.12f1 (ab2f669eaf9f)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Lathish V P/Desktop/train simulator/Game_Project/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3050 6GB Laptop GPU (ID=0x25ec)
+    Vendor:          NVIDIA
+    VRAM:            6001 MB
+    App VRAM Budget: 5233 MB
+    Driver:          32.0.15.9166
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56960
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004810 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.766 seconds
+Domain Reload Profiling: 2978ms
+	BeginReloadAssembly (297ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (32ms)
+	initialDomainReloadingComplete (158ms)
+	LoadAllAssembliesAndSetupDomain (715ms)
+		LoadAssemblies (287ms)
+		TypeCache.Refresh (475ms)
+			TypeCache.ScanAssembly (449ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (1767ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			BeforeProcessingInitializeOnLoad (271ms)
+			ProcessInitializeOnLoadAttributes (301ms)
+			ProcessInitializeOnLoadMethodAttributes (616ms)
+			EditorAssembliesLoaded (7ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 43 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.inputsystem@1.20.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.splines@2.9.2 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.splines@c3dd4719f1ee)
+    com.unity.searcher@4.9.5 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.settings-manager@2.1.2 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.settings-manager@a15de55d281e)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.cinemachine@6.6.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.cinemachine@39083c3c55f9)
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.render-pipelines.universal@dd3d9560a6c5)
+    com.unity.ugui@2.6.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.ugui@94a7352bff9c)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.director@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.render-pipelines.core@14f9251f6659)
+    com.unity.shadergraph@17.6.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.shadergraph@807b608040c3)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.collections@c70d71c1212e)
+    com.unity.mathematics@1.4.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.test-framework@1.8.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.test-framework@2722643cd836)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.test-framework.performance@ea656cb418af)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.25 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/Lathish V P/Desktop/train simulator/Game_Project
+DisplayProgressbar: Compiling Scripts
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\DotNetSdk\dotnet.exe "C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/Lathish V P/Desktop/train simulator/Game_Project
+ExitCode: 4 Duration: 17s
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Cinemachine.dll (+2 others) [CacheMiss 44c80424c2bbd639b14ea7d70f70c41900000000000000000000000000000006]
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.ShaderGraph.Editor.dll (+2 others) [CacheMiss dbd4e8f8c18fd4986550f39d58e8c84600000000000000000000000000000006]
+[614/806    1s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aE-inputdata.json
+[BUSY       7s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Cinemachine.dll (+2 others)
+[615/806    8s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Cinemachine.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Cinemachine.dll (+2 others) [CacheWrite 44c80424c2bbd639b14ea7d70f70c41900000000000000000000000000000006]
+[BUSY      14s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.ShaderGraph.Editor.dll (+2 others)
+[616/806   17s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.ShaderGraph.Editor.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.ShaderGraph.Editor.dll (+2 others) [CacheWrite dbd4e8f8c18fd4986550f39d58e8c84600000000000000000000000000000006]
+*** Tundra requires additional run (17.86 seconds), 3 items updated, 614 evaluated
+ExitCode: 0 Duration: 2s284ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/Lathish V P/Desktop/train simulator/Game_Project
+ExitCode: 0 Duration: 33s
+Finished compiling graph: 809 nodes, 14691 flattened edges (12223 ToBuild, 118 ToUse), maximum node priority 940
+[618/806    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.2D.Editor.Overrides.dll.mvfrm
+[619/806    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Editor.dll.mvfrm
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.2D.Editor.Overrides.dll (+2 others) [CacheMiss 666fe6236c8256adf956814c569c8b9000000000000000000000000000000006]
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Editor.dll (+2 others) [CacheMiss 3723e12bfa999318cf678c9ce63d676f00000000000000000000000000000006]
+[620/806    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[621/806    1s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.2D.Editor.Overrides.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.2D.Editor.Overrides.dll (+2 others) [CacheWrite 666fe6236c8256adf956814c569c8b9000000000000000000000000000000006]
+[623/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.PerformanceTesting.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.PerformanceTesting.dll, with 150 defines and 276 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[625/806    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Universal.2D.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.2D.Runtime.dll, with 151 defines and 286 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[BUSY       7s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Editor.dll (+2 others)
+[626/806    9s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Editor.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Editor.dll (+2 others) [CacheWrite 3723e12bfa999318cf678c9ce63d676f00000000000000000000000000000006]
+[628/806    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1900b0aE.dag/Unity.Cinemachine.Editor.dll.mvfrm
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Cinemachine.Editor.dll (+2 others) [CacheMiss 58491356e225e83b17058b2414059c8c00000000000000000000000000000006]
+[629/806    8s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Universal.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Runtime.dll, with 155 defines and 291 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[630/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Universal.Config.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Config.Runtime.dll, with 149 defines and 281 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[631/806    9s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Core.Runtime.Shared.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Runtime.Shared.dll, with 149 defines and 283 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[632/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.PathTracing.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.PathTracing.Runtime.dll, with 152 defines and 284 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[633/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime.dll, with 149 defines and 280 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[634/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Burst.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Burst.dll, with 149 defines and 280 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[635/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.InputSystem.ForUI.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.ForUI.dll, with 149 defines and 281 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[636/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.InputSystem.TestFramework.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.TestFramework.dll, with 151 defines and 278 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[637/806    5s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Cinemachine.Editor.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Cinemachine.Editor.dll (+2 others) [CacheWrite 58491356e225e83b17058b2414059c8c00000000000000000000000000000006]
+[639/806    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll.mvfrm
+[640/806    4s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Mathematics.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Mathematics.dll, with 149 defines and 280 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[641/806    4s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Collections.Tests.CoreCLR.PublicJobPrivateGeneric.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Collections.Tests.CoreCLR.PublicJobPrivateGeneric.dll, with 149 defines and 281 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[642/806    0s] MovedFromExtractor-Combine Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll.mvfrm
+[643/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Collections.Tests.CoreCLR.PrivateJobNested.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Collections.Tests.CoreCLR.PrivateJobNested.dll, with 149 defines and 281 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[644/806    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Cinemachine.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Cinemachine.dll, with 158 defines and 286 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[645/806    1s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\Camera\TrainCameraController.cs(37,40): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+[646/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.TextMeshPro.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.dll, with 150 defines and 281 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[647/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/UnityEngine.TestRunner.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/UnityEngine.TestRunner.dll, with 150 defines and 273 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[648/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipeline.Universal.ShaderLibrary.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipeline.Universal.ShaderLibrary.dll, with 149 defines and 281 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[649/806    1s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Scripts\Editor\TrainSimulatorProjectSetup.cs(63,13): warning CS0618: 'PlayerSettings.SetApplicationIdentifier(BuildTargetGroup, string)' is obsolete: 'Use SetApplicationIdentifier(NamedBuildTarget buildTarget, string identifier) instead'
+
+Assets\Scripts\Editor\TrainSimulatorProjectSetup.cs(64,13): warning CS0618: 'PlayerSettings.SetApplicationIdentifier(BuildTargetGroup, string)' is obsolete: 'Use SetApplicationIdentifier(NamedBuildTarget buildTarget, string identifier) instead'
+
+Assets\Scripts\Editor\TrainSimulatorProjectSetup.cs(65,13): warning CS0618: 'PlayerSettings.SetApplicationIdentifier(BuildTargetGroup, string)' is obsolete: 'Use SetApplicationIdentifier(NamedBuildTarget buildTarget, string identifier) instead'
+
+Assets\Scripts\Editor\TrainSimulatorProjectSetup.cs(67,52): warning CS0618: 'AndroidSdkVersions.AndroidApiLevel24' is obsolete: 'Minimum supported Android API level is 26 (Android 8.0). Please use AndroidApiLevel26 or higher. This warning will become an error on a next release.'
+[650/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.GPUDriven.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.GPUDriven.Runtime.dll, with 150 defines and 285 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[651/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Profiling.Core.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Profiling.Core.dll, with 149 defines and 280 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[652/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Collections.Tests.CoreCLR.ProtectedJobNested.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Collections.Tests.CoreCLR.ProtectedJobNested.dll, with 149 defines and 281 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[654/806    2s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 149 defines and 324 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[655/806    3s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.SurfaceCache.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.SurfaceCache.Runtime.dll, with 150 defines and 284 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[656/806    3s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.InternalAPIEngineBridge.004.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEngineBridge.004.dll, with 149 defines and 280 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[658/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Splines.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Splines.dll, with 151 defines and 282 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[660/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/UnityEngine.UI.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.dll, with 154 defines and 278 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[661/806    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.InputSystem.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.dll, with 161 defines and 280 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[662/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Universal.Shaders.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Shaders.dll, with 149 defines and 280 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[663/806    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Core.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Runtime.dll, with 153 defines and 284 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[664/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 147 defines and 351 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[665/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.UnifiedRayTracing.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.UnifiedRayTracing.Runtime.dll, with 151 defines and 284 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[666/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Core.ShaderLibrary.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.ShaderLibrary.dll, with 149 defines and 280 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[667/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Editor.dll, with 147 defines and 303 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[668/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.GraphAuthoring.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.GraphAuthoring.Editor.dll, with 147 defines and 303 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[669/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Rendering.LightTransport.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Rendering.LightTransport.Editor.dll, with 147 defines and 303 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[670/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Collections.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Collections.Editor.dll, with 148 defines and 304 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[671/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Universal.2D.Editor.Overrides.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.2D.Editor.Overrides.dll, with 147 defines and 311 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[672/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.ShaderGraph.Utilities.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.ShaderGraph.Utilities.dll, with 147 defines and 303 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[673/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.InternalAPIEditorBridge.ShaderGraph.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEditorBridge.ShaderGraph.Editor.dll, with 147 defines and 303 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[674/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/UnityEditor.UI.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.dll, with 150 defines and 302 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[675/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.PathTracing.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.PathTracing.Editor.dll, with 148 defines and 307 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[676/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Settings.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Settings.Editor.dll, with 147 defines and 303 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[677/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.InputSystem.ForUI.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.ForUI.Editor.dll, with 147 defines and 305 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[678/806    2s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.ShaderGraph.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.ShaderGraph.Editor.dll, with 147 defines and 309 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[679/806    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Universal.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Editor.dll, with 149 defines and 315 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[680/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Core.Editor.Shared.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Editor.Shared.dll, with 147 defines and 310 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[681/806    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Cinemachine.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Cinemachine.Editor.dll, with 154 defines and 312 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[682/806    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.TextMeshPro.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.dll, with 147 defines and 305 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[683/806    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Core.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Editor.dll, with 151 defines and 312 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[684/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/UnityEditor.UI.Analytics.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.Analytics.dll, with 147 defines and 304 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[685/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.PerformanceTesting.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.PerformanceTesting.Editor.dll, with 148 defines and 301 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[686/806    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/UnityEditor.TestRunner.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/UnityEditor.TestRunner.dll, with 148 defines and 301 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[687/806    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Splines.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Splines.Editor.dll, with 147 defines and 306 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[688/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.dll
+[689/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Cinemachine.dll
+[690/806    0s] CopyFiles Library/ScriptAssemblies/UnityEngine.UI.dll
+[691/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.TestFramework.dll
+[692/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.dll
+[693/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.004.dll
+[694/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Shaders.dll
+[695/806    0s] CopyFiles Library/ScriptAssemblies/Unity.SurfaceCache.Runtime.dll
+[696/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.Tests.CoreCLR.ProtectedJobNested.dll
+[697/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.GPUDriven.Runtime.dll
+[698/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.dll
+[699/806    0s] CopyFiles Library/ScriptAssemblies/Unity.UnifiedRayTracing.Runtime.dll
+[700/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll
+[701/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.InputSystem.DocCodeSamples.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.DocCodeSamples.dll, with 147 defines and 301 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[702/806    0s] CopyFiles Library/ScriptAssemblies/UnityEngine.TestRunner.dll
+[703/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime.dll
+[704/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Burst.dll
+[705/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Runtime.dll
+[706/806    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[707/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Shared.dll
+[708/806    0s] CopyFiles Library/ScriptAssemblies/Unity.PathTracing.Runtime.dll
+[709/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.Tests.CoreCLR.PrivateJobNested.dll
+[710/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.Tests.CoreCLR.PublicJobPrivateGeneric.dll
+[711/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.Tests.CoreCLR.InternalJobNestedPrivate.dll
+[712/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.2D.Runtime.dll
+[713/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Splines.dll
+[714/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.Shared.dll
+[715/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.dll
+[716/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.ForUI.dll
+[717/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Mathematics.dll
+[718/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Profiling.Core.dll
+[719/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.ShaderLibrary.dll
+[720/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipeline.Universal.ShaderLibrary.dll
+[721/806    0s] CopyFiles Library/ScriptAssemblies/Unity.PerformanceTesting.dll
+[722/806    0s] CopyFiles Library/ScriptAssemblies/Unity.TextMeshPro.dll
+[723/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.DocCodeSamples.dll
+[724/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Splines.Editor.dll
+[725/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Splines.Editor.pdb
+[726/806    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.TestRunner.dll
+[727/806    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.TestRunner.pdb
+[728/806    0s] CopyFiles Library/ScriptAssemblies/Unity.PerformanceTesting.Editor.dll
+[729/806    0s] CopyFiles Library/ScriptAssemblies/Unity.PerformanceTesting.Editor.pdb
+[730/806    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.UI.Analytics.dll
+[731/806    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.UI.Analytics.pdb
+[732/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.pdb
+[733/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.dll
+[734/806    0s] CopyFiles Library/ScriptAssemblies/Unity.TextMeshPro.Editor.pdb
+[735/806    0s] CopyFiles Library/ScriptAssemblies/Unity.TextMeshPro.Editor.dll
+[736/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Cinemachine.Editor.dll
+[737/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Cinemachine.Editor.pdb
+[738/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Shared.dll
+[739/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Shared.pdb
+[740/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.pdb
+[741/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.dll
+[742/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.DocCodeSamples.pdb
+[743/806    0s] CopyFiles Library/ScriptAssemblies/Unity.ShaderGraph.Editor.pdb
+[744/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.ForUI.Editor.dll
+[745/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.ForUI.Editor.pdb
+[746/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Settings.Editor.pdb
+[747/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Settings.Editor.dll
+[748/806    0s] CopyFiles Library/ScriptAssemblies/Unity.PathTracing.Editor.pdb
+[749/806    0s] CopyFiles Library/ScriptAssemblies/Unity.PathTracing.Editor.dll
+[750/806    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.UI.dll
+[751/806    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.UI.pdb
+[752/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEditorBridge.ShaderGraph.Editor.pdb
+[753/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEditorBridge.ShaderGraph.Editor.dll
+[754/806    0s] CopyFiles Library/ScriptAssemblies/Unity.ShaderGraph.Utilities.pdb
+[755/806    0s] CopyFiles Library/ScriptAssemblies/Unity.ShaderGraph.Utilities.dll
+[756/806    0s] CopyFiles Library/ScriptAssemblies/Unity.ShaderGraph.Editor.dll
+[757/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.2D.Editor.Overrides.dll
+[758/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.Editor.pdb
+[759/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.2D.Editor.Overrides.pdb
+[760/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Rendering.LightTransport.Editor.pdb
+[761/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Rendering.LightTransport.Editor.dll
+[762/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.Editor.dll
+[763/806    0s] CopyFiles Library/ScriptAssemblies/Unity.GraphAuthoring.Editor.pdb
+[764/806    0s] CopyFiles Library/ScriptAssemblies/Unity.GraphAuthoring.Editor.dll
+[765/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Editor.dll
+[766/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.ShaderLibrary.pdb
+[767/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Editor.pdb
+[768/806    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+[769/806    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[770/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.pdb
+[771/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Shaders.pdb
+[772/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.pdb
+[773/806    0s] CopyFiles Library/ScriptAssemblies/UnityEngine.UI.pdb
+[774/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.pdb
+[775/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Splines.pdb
+[776/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.pdb
+[777/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.004.pdb
+[778/806    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[779/806    0s] CopyFiles Library/ScriptAssemblies/Unity.SurfaceCache.Runtime.pdb
+[780/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.Tests.CoreCLR.InternalJobNestedPrivate.pdb
+[781/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.Tests.CoreCLR.ProtectedJobNested.pdb
+[782/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Profiling.Core.pdb
+[783/806    0s] CopyFiles Library/ScriptAssemblies/Unity.UnifiedRayTracing.Runtime.pdb
+[784/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.GPUDriven.Runtime.pdb
+[785/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipeline.Universal.ShaderLibrary.pdb
+[786/806    0s] CopyFiles Library/ScriptAssemblies/UnityEngine.TestRunner.pdb
+[787/806    0s] CopyFiles Library/ScriptAssemblies/Unity.TextMeshPro.pdb
+[788/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Cinemachine.pdb
+[789/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.Tests.CoreCLR.PrivateJobNested.pdb
+[790/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.Tests.CoreCLR.PublicJobPrivateGeneric.pdb
+[791/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Mathematics.pdb
+[792/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.TestFramework.pdb
+[793/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.ForUI.pdb
+[794/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Burst.pdb
+[795/806    0s] CopyFiles Library/ScriptAssemblies/Unity.PathTracing.Runtime.pdb
+[796/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.ObjectDispatcher.Runtime.pdb
+[797/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Shared.pdb
+[798/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Runtime.pdb
+[799/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.pdb
+[800/806    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.2D.Runtime.pdb
+[801/806    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.Shared.pdb
+[802/806    0s] CopyFiles Library/ScriptAssemblies/Unity.PerformanceTesting.pdb
+[803/806    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Searcher.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Searcher.Editor.dll, with 147 defines and 303 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[804/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Searcher.Editor.pdb
+[805/806    0s] CopyFiles Library/ScriptAssemblies/Unity.Searcher.Editor.dll
+*** Tundra build success (33.65 seconds), 181 items updated, 806 evaluated
+Assets\Scripts\Camera\TrainCameraController.cs(37,40): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\Scripts\Editor\TrainSimulatorProjectSetup.cs(63,13): warning CS0618: 'PlayerSettings.SetApplicationIdentifier(BuildTargetGroup, string)' is obsolete: 'Use SetApplicationIdentifier(NamedBuildTarget buildTarget, string identifier) instead'
+Assets\Scripts\Editor\TrainSimulatorProjectSetup.cs(64,13): warning CS0618: 'PlayerSettings.SetApplicationIdentifier(BuildTargetGroup, string)' is obsolete: 'Use SetApplicationIdentifier(NamedBuildTarget buildTarget, string identifier) instead'
+Assets\Scripts\Editor\TrainSimulatorProjectSetup.cs(65,13): warning CS0618: 'PlayerSettings.SetApplicationIdentifier(BuildTargetGroup, string)' is obsolete: 'Use SetApplicationIdentifier(NamedBuildTarget buildTarget, string identifier) instead'
+Assets\Scripts\Editor\TrainSimulatorProjectSetup.cs(67,52): warning CS0618: 'AndroidSdkVersions.AndroidApiLevel24' is obsolete: 'Minimum supported Android API level is 26 (Android 8.0). Please use AndroidApiLevel26 or higher. This warning will become an error on a next release.'
+Total cache size 290782994
+Total cache size after purge 267891898, took 00:00:01.2412552
+AssetDatabase: script compilation time: 67.070047s
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Importing 'GUID: 691b7a81d45199746b55ece3cd2cdb3f - Path: Assets/_Project' with importer (DefaultImporter)
+Imported 'GUID: 691b7a81d45199746b55ece3cd2cdb3f' -> (Import Result ID: 'a50e5831cc2333d0f752e144691b9f14') in 0.049 seconds [static dependencies only]. Details - ImportResultOutputID=3eeedf9cd20d765a617cfd05bebad657 DependenciesID=034cddf0d0036c534ea08c2a02e0cf98 StaticDependenciesID=d776173742805d957f2b178d482108d0 
+Importing 'GUID: d129dcf9c05c52547bfe0d42d1064203 - Path: Assets/_Project/Scripts' with importer (DefaultImporter)
+Imported 'GUID: d129dcf9c05c52547bfe0d42d1064203' -> (Import Result ID: 'b2ceaff64939c4ec30cbd86615871a45') in 0.017 seconds [static dependencies only]. Details - ImportResultOutputID=5459860b60b35d368d72d32f40368ef4 DependenciesID=9f6f60d8505e0ca861ea4eff99292431 StaticDependenciesID=edf1119b7ab99c027849a1a9eca39fe0 
+Importing 'GUID: 15285b1b0764dc74185f1d418228b968 - Path: Assets/_Project/Art' with importer (DefaultImporter)
+Imported 'GUID: 15285b1b0764dc74185f1d418228b968' -> (Import Result ID: 'c8cb0f165eaf34461948dbff8d4cbf6c') in 0.015 seconds [static dependencies only]. Details - ImportResultOutputID=4f4d49399bc60ff1d8f9395a8cb3811b DependenciesID=68153bc52cc10cf3975e3be955b92dd3 StaticDependenciesID=a9016af74a0f7292416b8dd6bfd9e3c0 
+Importing 'GUID: 3b06638a4c7f4744285cb1cd1910a6cb - Path: Assets/_Project/Prefabs' with importer (DefaultImporter)
+Imported 'GUID: 3b06638a4c7f4744285cb1cd1910a6cb' -> (Import Result ID: '6ed5c2af05dfe01f58b93aaef05df38e') in 0.015 seconds [static dependencies only]. Details - ImportResultOutputID=0f278fa8c3a8435223868b849f2b42b2 DependenciesID=3d085d4dea55e1317f5136559f48545d StaticDependenciesID=28c6c7c45158f9e3d8f2c10c93e9708a 
+Importing 'GUID: 3e2a4aacf3d59194c844ac197c8b9ff7 - Path: Assets/_Project/Materials' with importer (DefaultImporter)
+Imported 'GUID: 3e2a4aacf3d59194c844ac197c8b9ff7' -> (Import Result ID: '077717ab6b205010a65181e931ea4276') in 0.009 seconds [static dependencies only]. Details - ImportResultOutputID=827319d0a2767535d67f63cff4f3ff0f DependenciesID=bc0dfd658a2ee933cc65eb04467c5437 StaticDependenciesID=9b91c99cf8b4e01e46e2f6ec05b5b6d4 
+Importing 'GUID: d22bdf3779b04bc478fc0cb92deffa17 - Path: Assets/_Project/Materials/Trains' with importer (DefaultImporter)
+Imported 'GUID: d22bdf3779b04bc478fc0cb92deffa17' -> (Import Result ID: '908e45518e7adc8339e167604a360d04') in 0.013 seconds [static dependencies only]. Details - ImportResultOutputID=b1005d8e7b7dd9ab80e731c2fc611ed4 DependenciesID=3a3d37580915227190957b122f64f5f9 StaticDependenciesID=faa30aafe6607752b7a5962d3f28dea3 
+Importing 'GUID: b57e76c4e6abe1c438334392436ebdae - Path: Assets/_Project/Prefabs/Trains' with importer (DefaultImporter)
+Imported 'GUID: b57e76c4e6abe1c438334392436ebdae' -> (Import Result ID: '613e3007d154e22c0c03e9d17e1c25a7') in 0.011 seconds [static dependencies only]. Details - ImportResultOutputID=211ac78b38434a27a3ff9582f15f5e77 DependenciesID=81b1234f8e61939d9ee633d8c988ed8f StaticDependenciesID=6294963b18803d8f56b18b85a7ad48d1 
+Importing 'GUID: d9789cac38f5b3b48b40f1acb6803f26 - Path: Assets/_Project/Art/Trains' with importer (DefaultImporter)
+Imported 'GUID: d9789cac38f5b3b48b40f1acb6803f26' -> (Import Result ID: '35b118c62292ec4e96fb2e53b63c4d26') in 0.016 seconds [static dependencies only]. Details - ImportResultOutputID=9b00ecb17184de4f98036cb0112e7e85 DependenciesID=380ec93479f221829da761e74359d832 StaticDependenciesID=54a52ac1b01a884fc583fe784cbe446d 
+Importing 'GUID: 9a4440e165553cc41ad00d6470b7750d - Path: Assets/_Project/Scripts/Editor' with importer (DefaultImporter)
+Imported 'GUID: 9a4440e165553cc41ad00d6470b7750d' -> (Import Result ID: '726eb84c60c6e6628a8dd23304269d09') in 0.018 seconds [static dependencies only]. Details - ImportResultOutputID=610d8384ae9569d0fed42f68689a9663 DependenciesID=45592000080c02134b349ec9a4570fb8 StaticDependenciesID=120bbc3b6396dff5eecab0aeeeac2801 
+Importing 'GUID: 703183b6cc7b5d644b880eeb454a12d7 - Path: Assets/_Project/Art/Trains/Electric' with importer (DefaultImporter)
+Imported 'GUID: 703183b6cc7b5d644b880eeb454a12d7' -> (Import Result ID: '692bc2ced5be0dd260e15f917ab6812e') in 0.015 seconds [static dependencies only]. Details - ImportResultOutputID=63174d8b98ce91adc2c24e704b1b350f DependenciesID=90c9238da84bdb928ffab628378c0205 StaticDependenciesID=1eca2d82e4c477cfc0e0794d0d6357cb 
+Importing 'GUID: 216fd1cb6bff78d48ab7ca3c863f4054 - Path: Assets/_Project/Materials/Trains/WAP7' with importer (DefaultImporter)
+Imported 'GUID: 216fd1cb6bff78d48ab7ca3c863f4054' -> (Import Result ID: 'e9de6a9647f3855f07593484e5c1469b') in 0.012 seconds [static dependencies only]. Details - ImportResultOutputID=40f357c09d3fc76d3f6ec5a9d04517a8 DependenciesID=a40b7adb0728b7997740b662f0f48010 StaticDependenciesID=b71a6012e5b29172ded52686a44c557c 
+Importing 'GUID: 2204d70c32c948846a668589cd7c7dc2 - Path: Assets/_Project/Art/Trains/Electric/WAP7' with importer (DefaultImporter)
+Imported 'GUID: 2204d70c32c948846a668589cd7c7dc2' -> (Import Result ID: 'd4cc1074e607b043a97940fc301e2c08') in 0.010 seconds [static dependencies only]. Details - ImportResultOutputID=e19ec83e32883fda11b86f7c2962d61d DependenciesID=ad959a7914d1fe5194c8d4667c6f3704 StaticDependenciesID=9f5648c9e5b2a4e017f5a5f7df0c6114 
+Importing 'GUID: f2679816544183f44a99db0c15f19454 - Path: Assets/_Project/Art/Trains/Electric/WAP7/Textures' with importer (DefaultImporter)
+Imported 'GUID: f2679816544183f44a99db0c15f19454' -> (Import Result ID: '56b0744c6bc4d650433e45ed5a338536') in 0.013 seconds [static dependencies only]. Details - ImportResultOutputID=bcc79d0cfd0f8f44e654d703d5802e77 DependenciesID=09ee0b52a0edbbdc1243bd6d462ef1d2 StaticDependenciesID=36b059cb8739e1698c3392277b597622 
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.892 seconds
+Domain Reload Profiling: 4265ms
+	BeginReloadAssembly (868ms)
+		DisableScriptedObjects (159ms)
+		CreateAndSetChildDomain (311ms)
+	RebuildCommonClasses (20ms)
+	RebuildNativeTypeToScriptingClass (46ms)
+	initialDomainReloadingComplete (127ms)
+	LoadAllAssembliesAndSetupDomain (1311ms)
+		LoadAssemblies (672ms)
+		TypeCache.Refresh (254ms)
+			TypeCache.ScanAssembly (233ms)
+		AnalyzeDomain (170ms)
+			BuildScriptInfoCaches (137ms)
+			ResolveRequiredComponents (28ms)
+	FinalizeReload (1894ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (251ms)
+			ProcessInitializeOnLoadAttributes (382ms)
+			ProcessInitializeOnLoadMethodAttributes (584ms)
+			AfterProcessingInitializeOnLoad (27ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (53ms)
+Starting new worker id: 0 with log in C:/Users/Lathish V P/Desktop/train simulator/Game_Project/Logs/AssetImportWorkerHW0.log
+Importing 'GUID: b4031a35443b26d4087d13f02509da31 - Path: Assets/_Project/Art/Trains/Electric/WAP7/Textures/WAP7_Metal_Roughness.png' with importer (TextureImporter)
+Imported 'GUID: b4031a35443b26d4087d13f02509da31' -> (Import Result ID: 'ebe4da528ac4f580d9442ea2748f474c') in 0.062 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6a01e3657b3c0389de8cf22ae4f70852 DependenciesID=6171ce871db1d184341a6a98c365c997 StaticDependenciesID=e328d111b4f858b4ffef243d459c9590 
+Importing 'GUID: 56258ef18e6ba9c41b191a7753eba8ba - Path: Assets/_Project/Art/Trains/Electric/WAP7/Textures/WAP7_Decals_Signage.png' with importer (TextureImporter)
+Imported 'GUID: 56258ef18e6ba9c41b191a7753eba8ba' -> (Import Result ID: 'd20bafba25936d8a69607c57ae288cb1') in 0.048 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=51ecec613b972d2bb83e6f6d256c9236 DependenciesID=44eecb317fbbab2a4367788866729a45 StaticDependenciesID=bc136c55c1dd56ceeffb545556b68f80 
+Importing 'GUID: 077d37a48b6ec174b8fcc3bf339ab1e8 - Path: Assets/_Project/Art/Trains/Electric/WAP7/Textures/WAP7_Metal_Normal.png' with importer (TextureImporter)
+Imported 'GUID: 077d37a48b6ec174b8fcc3bf339ab1e8' -> (Import Result ID: '91e2d0568883c28a1ee88ec052e60e54') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eeb4aae32621ab365977264f6e6ac9e5 DependenciesID=b0f1bb2b275268056e33f0d7dc313f9d StaticDependenciesID=98361317085f9341b7047bf002104baf 
+Importing 'GUID: 1f19d7cdcb119d54b8e3c245bf7685ee - Path: Assets/_Project/Art/Trains/Electric/WAP7/Textures/WAP7_Metal_Detail.png' with importer (TextureImporter)
+Imported 'GUID: 1f19d7cdcb119d54b8e3c245bf7685ee' -> (Import Result ID: '166cc1991ff6abea1b340eb5530c22ee') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=17ecfee711efc918e08eae5b91ce495f DependenciesID=ec7dc69d6bf9c9dd25560dcdce9f542b StaticDependenciesID=38fae13ca0ffd4a17b1f363c866ada3c 
+Importing 'GUID: 117f743a96ea5b24e9890d8046ff4731 - Path: Assets/_Project/Art/Trains/Electric/WAP7/Indian_Passenger_Train.fbx' with importer (FBXImporter)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Imported 'GUID: 117f743a96ea5b24e9890d8046ff4731' -> (Import Result ID: '9ad576f018e3b5f86395ae758e784715') in 0.461 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=179908dfa81ce2dd324fdce49acb02eb DependenciesID=d613b7f16d7a370b1365e12d24f1fcb7 StaticDependenciesID=da875d0f56d1d2f25007e37769cbef1a 
+Importing 'GUID: d19f4f8a13b6edb48b986a47ec96402e - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapShadowMaskIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapShadowMaskIntegration.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: d19f4f8a13b6edb48b986a47ec96402e' -> (Import Result ID: '72d2640dd3fc57c7a75df685c8322802') in 0.090 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f9dbb8878dee466bab04c5f04677b6a3 DependenciesID=aa1209ce2addb7cf82c22bdc156d86ac StaticDependenciesID=9fd4e9b2e1ad89e7cbffc601eff4d03f 
+Importing 'GUID: 737a1597422c12547a8714d76a9406ec - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapGBufferDebug.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapGBufferDebug.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 737a1597422c12547a8714d76a9406ec' -> (Import Result ID: '77445b03d6771df1c687b17341a6f8d7') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=61a731ec2e965af6509290db51c999bb DependenciesID=ea457736d450bb82628d6117ffa85b91 StaticDependenciesID=b513b01e29d0aa4d28825e4d4fb57fb4 
+Importing 'GUID: f32463968f29423cad25aee15a14b9f1 - Path: Packages/com.unity.render-pipelines.core/Runtime/Lighting/SurfaceCache/PunctualLightSampling.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "PunctualLightSampling.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: f32463968f29423cad25aee15a14b9f1' -> (Import Result ID: '2e44020172e0d88717e9e05ec3bbfb2e') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5b74dbdc3cda1a9e7247de717fb66efb DependenciesID=1b84cc75de30185d72350287590ad06a StaticDependenciesID=b63d74c4e924df89cb98a36e44fc1845 
+Importing 'GUID: 1451d029813b192429211be28181beab - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapNormalIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapNormalIntegration.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 1451d029813b192429211be28181beab' -> (Import Result ID: '14c959ddf450cad3180d1f5ce9c96658') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a878b954db6df32662d2c0ad29fce203 DependenciesID=fe6fcabde0bb4245f14d99b40d4177a8 StaticDependenciesID=5afd8eadeec03e368f74c3a5603c453d 
+Importing 'GUID: 94a070d33e408384bafc1dea4a565df9 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "TraceRenderingLayerMask.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 94a070d33e408384bafc1dea4a565df9' -> (Import Result ID: '249bae6465882620ac2ecd7e424265d7') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c1a9ea854ae7e96ca0081baf266dc629 DependenciesID=c77f0ef09528ea1917704d7528240164 StaticDependenciesID=25a592d065c9c4788553066128367c57 
+Importing 'GUID: 94a39d12848d8d64ca962a72b74e7c50 - Path: Packages/com.unity.render-pipelines.core/Runtime/Lighting/SurfaceCache/Estimation.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "Estimation.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 94a39d12848d8d64ca962a72b74e7c50' -> (Import Result ID: 'f4aa491f9562b859221ba626d80c4b0a') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=741477bbda30f1f699ecae921312bd84 DependenciesID=483843bf079c2f54afd39881da75d270 StaticDependenciesID=ffb0a11028fb7b99287455d15347e1d8 
+Importing 'GUID: f5ba4d424d4566249b3d94cf81a3e916 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapDirectDirectionalAndEnvironmentIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapDirectDirectionalAndEnvironmentIntegration.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: f5ba4d424d4566249b3d94cf81a3e916' -> (Import Result ID: '52218f4931aa2aa4bb12d00a2b9e8c4d') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dd585eb9a392fa4e54155f6209689958 DependenciesID=1260891b891b91ed2154dcfc9de9fe76 StaticDependenciesID=d4bdfd2147f181839dcd88d16b4cc45b 
+Importing 'GUID: 7624adbeb148b5c48ab5ab660cc2602a - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapIndirectIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapIndirectIntegration.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 7624adbeb148b5c48ab5ab660cc2602a' -> (Import Result ID: '008685a03228789b35f5a79d534485fc') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e7e45408151d6855ccd8951fa0bcbc6 DependenciesID=753d2a4cef13ec932fba32024b492d80 StaticDependenciesID=637eaa30376abb268136eb146f59c034 
+Importing 'GUID: 5951703b3d165764c95c653e98350884 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapDirectBRDFIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapDirectBRDFIntegration.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 5951703b3d165764c95c653e98350884' -> (Import Result ID: '7a194d238486f56822a3101605b75d97') in 0.035 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1a1b6702e73bc9eeedfcd351ad5c8a52 DependenciesID=c83ccfa14d55fcc33b278b2c7b1ffe49 StaticDependenciesID=059ad849da4bff5dcc29e3cff7813344 
+Importing 'GUID: 99ac6221b6ecd7b479be13e8b9866300 - Path: Packages/com.unity.render-pipelines.core/Tests/Editor/PathTracing/Shaders/TerrainRayMarchingTest.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "TerrainRayMarchingTest.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 99ac6221b6ecd7b479be13e8b9866300' -> (Import Result ID: 'fb958878e922e54ab5299d240b1a6829') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=36de46a95ca44b9876e23f3a54d4efff DependenciesID=3bd08ebcdcee6c603137ee396483082c StaticDependenciesID=9bd449fe018a48415143d373811214ef 
+Importing 'GUID: e9f4de6d1e07fb94f9a60d35b618f724 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapGBufferIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapGBufferIntegration.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: e9f4de6d1e07fb94f9a60d35b618f724' -> (Import Result ID: '816ac97f3b3caf9307ded9db5ff945aa') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0deb36c6fab18f678bb693ba995829c3 DependenciesID=9a6ccdfbe61ebba5850c719837e674df StaticDependenciesID=3c625e26646b7228663e0de2b2c1d69b 
+Importing 'GUID: 5a2a534753fbdb44e96c3c78b5a6999d - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/DynamicGI/DynamicGISkyOcclusion.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "DynamicGISkyOcclusion.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 5a2a534753fbdb44e96c3c78b5a6999d' -> (Import Result ID: 'f07386b85adf03b9891cc5bb89d94af3') in 0.047 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2aa8f8730f90ac43cc95acb14d83e933 DependenciesID=af23d04f6b74d83dfd9c3fa4b0c88040 StaticDependenciesID=72ee5fda06862b709c15f6cbb7db6f05 
+Importing 'GUID: 5bbebdef5916845478fcef13fa10d89f - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapDirectStochasticLightIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapDirectStochasticLightIntegration.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 5bbebdef5916845478fcef13fa10d89f' -> (Import Result ID: 'e977dc8ed150169e26bf6505bbfbf10a') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5f7c7b26263995153027a550e5f13987 DependenciesID=0c649d01c97cf6407dad1739464ff986 StaticDependenciesID=471ca71b6b19c4611a46691a7356c8a6 
+Importing 'GUID: 1c410815c01ce1d4d82c645c0cd45747 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapAOIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapAOIntegration.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 1c410815c01ce1d4d82c645c0cd45747' -> (Import Result ID: '89d6c284929cf19f58e4a4e7f69da8dd') in 0.035 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=57176e018260e661bc3a8bf7975e8466 DependenciesID=98f9dfb5a4247ea56d35b9b426d0d204 StaticDependenciesID=219d1b7269d01f2442d424f53e04d073 
+Importing 'GUID: 2c32233d92a2d0745930664c087c5c9a - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationValidity.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationValidity.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 2c32233d92a2d0745930664c087c5c9a' -> (Import Result ID: 'c5b87a6b0e3c5cf36c6dc871ea3f4af1') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f50b2352b33f23fef5dbefc3c9ef269a DependenciesID=d8b1fe711208be5281de983d4314c421 StaticDependenciesID=89ce6b5e76d568c473e42bb2e82d857d 
+Importing 'GUID: ace95ac84e213794891b4bd7c9b3c158 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapValidityIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapValidityIntegration.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: ace95ac84e213794891b4bd7c9b3c158' -> (Import Result ID: '0c83ac3676341b808b21fd74ce58cc7d') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3adc9b6b6f9b74bee96ce00bb12d9b07 DependenciesID=daae5bbe44386497ae40d935ebaef4e0 StaticDependenciesID=af3a8789fbe725883be9c99ebb7cf5e2 
+Importing 'GUID: 5ecdabd800f05984696f22ba95284516 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationIndirect.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationIndirect.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 5ecdabd800f05984696f22ba95284516' -> (Import Result ID: '467165270ef9c56af02f34dd42e1103e') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=790b9f2d059743c1f7629bb98d643732 DependenciesID=9ce0f791d82b06b0425b077c9d173592 StaticDependenciesID=1ad901001e2e557153e1de5753d25220 
+Importing 'GUID: 6e0b547bab30a804c8123974120d583f - Path: Packages/com.unity.render-pipelines.core/Tests/Runtime/PathTracing/PathIteratorTest.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "PathIteratorTest.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 6e0b547bab30a804c8123974120d583f' -> (Import Result ID: '80fa61aaddaa7a02b4599925b418f6d5') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ec47791e8598c6f4f57a22550cad82eb DependenciesID=cb4125bf43c55f9ee4651a50679cb7e4 StaticDependenciesID=e24ea404bb4dabe55ffbcaa7b840b299 
+Importing 'GUID: de3013e16d99f2746ab1735ec06a660b - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationOcclusion.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationOcclusion.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: de3013e16d99f2746ab1735ec06a660b' -> (Import Result ID: 'f67df2d569f25e3102c4f609c629a1da') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4ef1ce00aa6383b8cccecd38f2ff4c4b DependenciesID=cff30e9e7ea61ef0dccd514cee766d89 StaticDependenciesID=d23a0c4a2896e547ad436f2fd232bb27 
+Importing 'GUID: fe7f1a959d1d3f544a208b7e8805e6cd - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationDirectDirectionalAndEnvironment.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationDirectDirectionalAndEnvironment.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: fe7f1a959d1d3f544a208b7e8805e6cd' -> (Import Result ID: '1155bbcc70dc3f176c7f0be060e90d97') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7e6c367720f554cedc8db48c4d16bb65 DependenciesID=febe0f2bfe8656085ebd7ea0523cb10f StaticDependenciesID=b8525778ccd6bf87644fae631483c773 
+Importing 'GUID: 1f9bfe60b4ad75943a5281839c1a4e5c - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationDirectStochasticLight.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationDirectStochasticLight.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 1f9bfe60b4ad75943a5281839c1a4e5c' -> (Import Result ID: '66c83bb8b55cbb0cbe4fe99ac8528ff2') in 0.033 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0a96f71d0003c1e2ecbf027d84273a9a DependenciesID=09aea4456dfcd797265fa106dd20ed72 StaticDependenciesID=bb23e9aed0fe8778db1283cad6c57003 
+Importing 'GUID: ff2cbab5da58bf04d82c5f34037ed123 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/VirtualOffset/TraceVirtualOffset.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "TraceVirtualOffset.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: ff2cbab5da58bf04d82c5f34037ed123' -> (Import Result ID: '54662d3703b760322c42dd4861ab738b') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9558791254e123d175de1d12bb95c6df DependenciesID=7bc4d1139138aedbbb5b3c2af219e687 StaticDependenciesID=577fb2ca56f9c9cef1dba593cc7f61b6 
+
+Asset Pipeline Refresh (id=8be380d28c421204cb5cc33728c058f7): Total: 76.184 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=40 (actual=40, local cache=0, cache server=0)
+		Asset DB Process Time: managed=96 ms, native=4931 ms
+		Asset DB Callback time: managed=451 ms, native=940 ms
+		Scripting: domain reloads=1, domain reload time=2531 ms, compile time=67082 ms, other=150 ms
+		Project Asset Count: scripts=967, non-scripts=1738
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 266.316ms
+	ApplyChangesToAssetFolders: 1.093ms
+	Scan: 384.416ms
+	Collect global state as custom dependencies: 35.016ms
+	CategorizeScriptCompilationAssets: 54.122ms
+	ProcessAssetsWithTransientArtifactChanges: 129.179ms
+	CategorizeAssets: 116.335ms
+	CompileScripts: 67081.800ms
+	ImportOutOfDateAssets: 3554.561ms (1901.056ms without children)
+		ImportManagerImport: 1626.459ms (11.480ms without children)
+			UpdateCategorizedAssets: 2.679ms
+		UnloadImportedAssets: 3.512ms
+		ReloadImportedAssets: 1.402ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.717ms
+		ImportSchedulerStart: 22.750ms
+	PostProcessAllAssets: 1124.575ms
+		ComputeShaderImportPostprocess 359.420ms
+		RaytracingShaderImportPostprocess 313.432ms
+		ShaderAssetModifiedCallback 0.268ms
+		XRBuildSystem.XRAssetImported 0.197ms
+		PostProcessCallbackCreateDeferredMaterials 0.107ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 0.086ms
+		SpeedTreeImporter.PostprocessAllAssets 0.060ms
+		MonoPostProcessAllAssets: 446.348ms
+			AssetPostprocessor.OnPostprocessAllAssets 234.442ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 65.687ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 44.951ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 22.398ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 8.569ms
+			AssetChangedListener.OnPostprocessAllAssets 6.990ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 6.605ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 6.430ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 4.257ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 4.076ms
+			SyncVS.PostprocessSyncProject 3.567ms
+			MaterialPostprocessor.OnPostprocessAllAssets 2.961ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.502ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.742ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.130ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.111ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 1.037ms
+			AssetEvents.OnPostprocessAllAssets 0.733ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.708ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.659ms
+			CinemachineSettings.OnPostprocessAllAssets 0.646ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.616ms
+			PostProcessor.OnPostprocessAllAssets 0.570ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.430ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.387ms
+			DomainReloadProcessor.OnPostprocessAllAssets 0.385ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.355ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.309ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.296ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.276ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.250ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.209ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.187ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.173ms
+	PostAssetChangesProfiler: 8.270ms
+	UnloadStreamsBegin: 2.300ms
+	PersistCurrentRevisions: 1.139ms
+	GenerateScriptTypeHashes: 3.418ms
+	GenerateScriptTypeSerializationHashes: 5.707ms
+	Untracked: 3376.450ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 30.084ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Indian Railway Train Simulator
+Unloading 88 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4127 unused Assets / (8.8 MB). Loaded Objects now: 5008.
+Memory consumption went from 347.0 MB to 338.2 MB.
+Total: 18.686400 ms (FindLiveObjects: 0.630100 ms CreateObjectMapping: 0.350200 ms MarkObjects: 13.304500 ms  DeleteObjects: 4.167000 ms)
+
+Importing 'GUID: 56258ef18e6ba9c41b191a7753eba8ba - Path: Assets/_Project/Art/Trains/Electric/WAP7/Textures/WAP7_Decals_Signage.png' with importer (TextureImporter)
+Imported 'GUID: 56258ef18e6ba9c41b191a7753eba8ba' -> (Import Result ID: '72a0151a43d33ce8a8ac4f7fe82c06e1') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d8bd2006677fd75d7cc8bd4ea21b39a7 DependenciesID=d9d896cb35bec65f00b0f069fa3ab143 StaticDependenciesID=72f7db41402a45fe14ce2f19d4db1d5d 
+
+Asset Pipeline Refresh (id=9cebd45512b486440937441e04527900): Total: 0.308 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=2 (actual=1, local cache=1, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=292 ms
+		Asset DB Callback time: managed=10 ms, native=4 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=967, non-scripts=1738
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 8
+	ApplyChangesToAssetFolders: 0.192ms
+	Scan: 66.603ms
+	Collect global state as custom dependencies: 3.006ms
+	OnSourceAssetsModified: 1.222ms
+	ProcessAssetsWithTransientArtifactChanges: 0.118ms
+	CategorizeAssets: 113.133ms
+	ImportOutOfDateAssets: 35.985ms (0.894ms without children)
+		ImportManagerImport: 32.712ms (0.450ms without children)
+		UnloadImportedAssets: 1.279ms
+		ReloadImportedAssets: 0.273ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.608ms
+		ImportSchedulerStart: 0.435ms
+	PostProcessAllAssets: 12.279ms
+		XRBuildSystem.XRAssetImported 1.431ms
+		MonoPostProcessAllAssets: 9.601ms
+			AssetPostprocessor.OnPostprocessAllAssets 5.552ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 2.815ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.294ms
+			AssetChangedListener.OnPostprocessAllAssets 0.203ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.186ms
+	PostAssetChangesProfiler: 1.830ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.097ms
+	PersistCurrentRevisions: 0.217ms
+	Untracked: 28.177ms
+
+Importing 'GUID: 1f19d7cdcb119d54b8e3c245bf7685ee - Path: Assets/_Project/Art/Trains/Electric/WAP7/Textures/WAP7_Metal_Detail.png' with importer (TextureImporter)
+Imported 'GUID: 1f19d7cdcb119d54b8e3c245bf7685ee' -> (Import Result ID: 'b108fbffb2bb8c2caacbc9c77282aa17') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d3f1910883a1b2b8b9ab518f88c7350f DependenciesID=95a478cc875ffcfd6d3f4c11f19cdbc3 StaticDependenciesID=8b888ae959267fb7791913055fc9c154 
+Asset Pipeline Refresh (id=f6dddeb4549c4fa4e839bdfe76e79cf9): Total: 0.123 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 077d37a48b6ec174b8fcc3bf339ab1e8 - Path: Assets/_Project/Art/Trains/Electric/WAP7/Textures/WAP7_Metal_Normal.png' with importer (TextureImporter)
+Imported 'GUID: 077d37a48b6ec174b8fcc3bf339ab1e8' -> (Import Result ID: '0f41e6cbff85c6278436c6f3faa93d3b') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=82d271d082c855d6fa4ed2f5aa076538 DependenciesID=40e56011e6c7f62fec0a831ba3d6dd42 StaticDependenciesID=ced1bacd3a61438e8d00aa60d1b9112a 
+Asset Pipeline Refresh (id=e3a2760c0670f9e409bbe78c68a1b0b1): Total: 0.096 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b4031a35443b26d4087d13f02509da31 - Path: Assets/_Project/Art/Trains/Electric/WAP7/Textures/WAP7_Metal_Roughness.png' with importer (TextureImporter)
+Imported 'GUID: b4031a35443b26d4087d13f02509da31' -> (Import Result ID: '628c7b2d7086277b29151165c392a25e') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9af35ba2dec701fe0e8eaadbc5bda780 DependenciesID=99dd0f92f9528ecfeaecbbe1b3ae366d StaticDependenciesID=669f2213b33b81db1c2df132155cf416 
+Asset Pipeline Refresh (id=251c15f8632ea6541a1df52c0fb4b118): Total: 0.096 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 117f743a96ea5b24e9890d8046ff4731 - Path: Assets/_Project/Art/Trains/Electric/WAP7/Indian_Passenger_Train.fbx' with importer (FBXImporter)
+Imported 'GUID: 117f743a96ea5b24e9890d8046ff4731' -> (Import Result ID: 'b22a43073fbb9f03be117b465a72f21e') in 0.270 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=39c3c18d4b5370b3d6110294901f29f6 DependenciesID=cf897e1ded7a34fa56720bc0d4607cb8 StaticDependenciesID=12b4b63e7463dcd4d17fc0a6699312e9 
+
+Asset Pipeline Refresh (id=43862c96b6d7dcc4d93acb6f1f28976f): Total: 0.366 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=36 ms, native=326 ms
+		Asset DB Callback time: managed=1 ms, native=1 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=967, non-scripts=1738
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.197ms
+	Scan: 36.349ms
+	Collect global state as custom dependencies: 1.907ms
+	OnSourceAssetsModified: 0.065ms
+	ProcessAssetsWithTransientArtifactChanges: 0.094ms
+	CategorizeAssets: 36.478ms
+	ImportOutOfDateAssets: 277.351ms (4.025ms without children)
+		ImportManagerImport: 272.134ms (0.516ms without children)
+			UpdateCategorizedAssets: 0.069ms
+		UnloadImportedAssets: 0.309ms
+		ReloadImportedAssets: 0.698ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.567ms
+		ImportSchedulerStart: 0.270ms
+	PostProcessAllAssets: 1.727ms
+		XRBuildSystem.XRAssetImported 0.279ms
+		MonoPostProcessAllAssets: 1.057ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.161ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.145ms
+			SyncVS.PostprocessSyncProject 0.131ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.090ms
+	PostAssetChangesProfiler: 0.769ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.109ms
+	PersistCurrentRevisions: 0.193ms
+	Untracked: 10.988ms
+
+Importing 'GUID: 9a62a4c94c6428b4fbc0c5f837f4a095 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_BodyWhite.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9a62a4c94c6428b4fbc0c5f837f4a095' -> (Import Result ID: 'd425f5fbea5cb91482f7a8cc058ba40c') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=56a7f68689b60e572e7b9371bf7989d0 DependenciesID=0e1a8e6ee81d7a736556d4747b5bf25c StaticDependenciesID=1a017877ddf8af549b93f727a78d11f2 
+Asset Pipeline Refresh (id=a5addfd5ab80af74e9cb6f9d0728aa54): Total: 0.086 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: d449e509af4eada4a81ff75251698919 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_SignalRed.mat' with importer (NativeFormatImporter)
+Imported 'GUID: d449e509af4eada4a81ff75251698919' -> (Import Result ID: 'a7d7e4621cf59be566391f22559a5705') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=405d56854dda71d278a82270d2e16035 DependenciesID=d8da940c8b30b8d5554c9e0851d4a1da StaticDependenciesID=e3ab5e2750aa32028a6a7fbc0f1f629a 
+Refreshing native plugins compatible for Editor in 2.93 ms, found 0 plugins.
+Asset Pipeline Refresh (id=10b0684878a55ba4f907db524a0010d8): Total: 0.135 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: a727360a3fdf3a8498481345e0fc3b66 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_AccentYellow.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a727360a3fdf3a8498481345e0fc3b66' -> (Import Result ID: '1722fad78cee31e165806051b3215200') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=786d9cc687e5ed295f8cfdcb16ef5bf6 DependenciesID=663a11ea23c7bbe2ab91096df73ca2ff StaticDependenciesID=bd886b965bab89b2e8b8be39e311c0a2 
+Asset Pipeline Refresh (id=9269b3a6ff70f224b9470f7122a6f3b5): Total: 0.112 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b56b195151a245a4495ede1d62a107fc - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_BlackMask.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b56b195151a245a4495ede1d62a107fc' -> (Import Result ID: 'ff06728d6dd574dcb55e4a06affcc333') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=292772405def2078e21ebae98f4272b7 DependenciesID=f273ebc149805b9ceebe0e0bfffe45f7 StaticDependenciesID=d09aad7eb346eda58093c4fd0c6a5169 
+Asset Pipeline Refresh (id=72b51a26c911dcb4c803dbd27c22022c): Total: 0.102 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 8094b05424aeb3745808f1e52d106892 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_DarkMetal.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 8094b05424aeb3745808f1e52d106892' -> (Import Result ID: '8d0da5a16098fa774aa478f6d90374d5') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=4987fecc50175851a8d9668ef85d0760 DependenciesID=22b6bcb41e58332cd2563c4589cac463 StaticDependenciesID=18e543a2df975f61da4abc1596b4a472 
+Asset Pipeline Refresh (id=f0a6c472c50b0b946b695525c00002d5): Total: 0.103 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3f2d62b4a7eab9440aca18a72581fdf3 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_BogieGrey.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 3f2d62b4a7eab9440aca18a72581fdf3' -> (Import Result ID: 'c8fb692cd01feb39ae7570cbe562112f') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=98f3f509b96f9e414ad952907c2835cb DependenciesID=396ebe7cce37ed03ba901c945f29526d StaticDependenciesID=58fe00e6ad285a12df2fdea8089b1207 
+Asset Pipeline Refresh (id=2347f4ec9e400f44283f7ce66ad306fd): Total: 0.106 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 954db27ad22806946aa8924237bd92b3 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_WheelSteel.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 954db27ad22806946aa8924237bd92b3' -> (Import Result ID: '1410c610761adc96424ba80e43111f7b') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=69e48dd22f04b44ef109ee2fc36fa249 DependenciesID=c7ef8af54498878c1be4226c48b2582c StaticDependenciesID=3b74d04bb214e8dfed7b5e2569731c12 
+Asset Pipeline Refresh (id=8e0ca05378bec304cb44200b958f63f6): Total: 0.117 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 62c36bdfc918433468e9c089b94a180e - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_Chrome.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 62c36bdfc918433468e9c089b94a180e' -> (Import Result ID: '113d3c73c60a7f56e8748f1cd05cedff') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=1fb7cf822daf9d5a16151c221d6b0a5d DependenciesID=bc2d5fbe85cad7435579376724dcc859 StaticDependenciesID=e11b680b60e832cfd332e27df56d645c 
+Asset Pipeline Refresh (id=217ee6b0f1da3df45bd89ea97e7c999d): Total: 0.144 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e966077129d7be344a32ebcd5093cbc9 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_Copper.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e966077129d7be344a32ebcd5093cbc9' -> (Import Result ID: '4327e2c301cc2ab6d04d84037bedd72b') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=672702b20d4a73a910e569a40dd9e8f9 DependenciesID=b5e3e1088ba9ac9ac060f534388f68bb StaticDependenciesID=62cffa15384eccb5754fefd9ad706fe3 
+Asset Pipeline Refresh (id=738452df10859304eae4359eb12b22b8): Total: 0.090 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f2664cddac047b04dba8febfeabe44ff - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_Rubber.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f2664cddac047b04dba8febfeabe44ff' -> (Import Result ID: '473367b8eb477a19d65166a9369bd966') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=66b7cf32ca26f9dab00100c636d926be DependenciesID=9d30a37a9cdf759a045d9616ca950dde StaticDependenciesID=e084e47cd59906998e13200c4c10970c 
+Asset Pipeline Refresh (id=37492d061008a804c81c67e2bc443c43): Total: 0.119 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 20d2907587d2a094f941c38d0e99039a - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_Glass.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 20d2907587d2a094f941c38d0e99039a' -> (Import Result ID: 'e266b34d3b0d8f54f4eb08bd12e287a4') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=5d2b6a84a89c54edaf985df5f4c94560 DependenciesID=8ee036afd72eb4c25bcfe2878442497c StaticDependenciesID=3cd2a59f0727be39452f34ad5ddb1d1f 
+Asset Pipeline Refresh (id=d7b2b25236235894bb7c8df3441365bc): Total: 0.080 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f9b836838559ff34e86a5391915d9617 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_Insulator.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f9b836838559ff34e86a5391915d9617' -> (Import Result ID: 'dcf59cc209b0806933662c113aef2cc7') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=e46d96d81dd1cf006d93602447b2fdf2 DependenciesID=4dba762828f3d5c3c7f6e10eefb6cdb0 StaticDependenciesID=4415040cf596a9eafc730ecff955bca8 
+Asset Pipeline Refresh (id=99ec3a632803eaa459e6ca8e59187126): Total: 0.092 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f719ce916a67b2648b8178a6437c9b8f - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_VentGrill.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f719ce916a67b2648b8178a6437c9b8f' -> (Import Result ID: 'bdac9f3c043da3971e41f92098763157') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=847ea1317f0a012222cf1e23f6164ca2 DependenciesID=e9d64efda4b2384d5fa2673ada39c466 StaticDependenciesID=13abfb5045a99ff14b3fa959f20ad403 
+Asset Pipeline Refresh (id=61e4ba01a59c67b478276e95b11f2d82): Total: 0.079 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b720d195e965f74428e84a7cff4bd2ee - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_HeadlightEmit.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b720d195e965f74428e84a7cff4bd2ee' -> (Import Result ID: 'ad95b2d90d03f67c29a19732083ca260') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=9a5969f677577838ac44725854f76b4e DependenciesID=257a93cda01c666e43e788ebe446cc01 StaticDependenciesID=d6d289badc84a203a7908aad160d437d 
+Asset Pipeline Refresh (id=801bedff1b4dbaf4ab85dbadd5af2375): Total: 0.071 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 380d1f6f54add5841886393ef56e006d - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_MarkerRed.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 380d1f6f54add5841886393ef56e006d' -> (Import Result ID: '2e206b6844bf25a6c6c6c8a7c7d51d9c') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=b974a5b2ee5a07dc59d1b6ceec1e72b4 DependenciesID=502bcfc02e9e2d8ffec06298e30b17c1 StaticDependenciesID=dd422810c59d976120e92fc59d2ab4dd 
+Asset Pipeline Refresh (id=52d50fe0feb20bd43970bc08cc6f57b0): Total: 0.076 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e1ebd5caabc973242a75f343f177b213 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_CabWall.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e1ebd5caabc973242a75f343f177b213' -> (Import Result ID: '9475f18569ada338f2aaa652a88c73b0') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=ae82b8664894f408a773559de7f328ca DependenciesID=e4356939f6afb70c5ece48b28891b4b8 StaticDependenciesID=6d7ceed518598221e575ea8bdca6d218 
+Asset Pipeline Refresh (id=2cb038039cf326840882fed38b004276): Total: 0.075 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 4fc3026abae2c864991c37c128df5edf - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_ControlDesk.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 4fc3026abae2c864991c37c128df5edf' -> (Import Result ID: '40c97283f557c7473cb9d0a3f7b3eddd') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=415a4e7f7ff65087e41542a4108e6be4 DependenciesID=d77220677562b04300e995ad2621b6f4 StaticDependenciesID=a862d44c8c9b923f5698cfacc824cda6 
+Asset Pipeline Refresh (id=f15bf39eec2dc0a4296ac32066c8c09f): Total: 0.069 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f6f0cb70ec796b94599bb38557d12d56 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_SeatFabric.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f6f0cb70ec796b94599bb38557d12d56' -> (Import Result ID: 'fe382f23d98b87676e305211574a058f') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=810f44267f7e29d68dc0391425fc80fa DependenciesID=f04a4a04d02f908afdec7b6051a72023 StaticDependenciesID=a2f8b39905fc389f95bc225605fbf210 
+Asset Pipeline Refresh (id=2e6cafdb528ccec478ce4fba052784c5): Total: 0.087 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: cb33409a1a5b55d4793fcd8a88a0594a - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_GaugeEmit.mat' with importer (NativeFormatImporter)
+Imported 'GUID: cb33409a1a5b55d4793fcd8a88a0594a' -> (Import Result ID: '6b32321c56c247360c831a6a2a3163f1') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=4fba951dda635ac2b84daa8b4f30125c DependenciesID=282868f04074abaf3a652f134ef33b65 StaticDependenciesID=10cc4a715cf53bd37072f8595d7bf6d3 
+Asset Pipeline Refresh (id=e5a48e13688ba9b44ab9085f0e94e360): Total: 0.078 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 1f751d69ba7b7724fb1c528d613ddfba - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_CabLightEmit.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1f751d69ba7b7724fb1c528d613ddfba' -> (Import Result ID: 'b2b6ddb18205193381b3af2d3f09df4d') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=2646b15937b5956769d4193e2990acd2 DependenciesID=193438160cd88e75459e34f0965fe9c5 StaticDependenciesID=188ab5c8d35a609da5651d3cb6cc5212 
+Asset Pipeline Refresh (id=4aec6f84885ae084bb3f715e52c1ddb6): Total: 0.095 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 7203b2c969d8b0a4f91e0bed7b67bea0 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_Decals.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 7203b2c969d8b0a4f91e0bed7b67bea0' -> (Import Result ID: '465380e0d51587fbed2f3e65cdf4e15a') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=110565370264471b77177c58961e300e DependenciesID=98b9ed0b871ad7483f438f111b82e7c8 StaticDependenciesID=7181d45cb8b497056d4bb8293a32ce4d 
+Asset Pipeline Refresh (id=262984bdd77d57844b76d8a458304515): Total: 0.078 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b1e88ff7f37c1864b85502ceaa432002 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_Blue.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b1e88ff7f37c1864b85502ceaa432002' -> (Import Result ID: '7922ef0a8112a8a3fbec0d7825ddd180') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=d85ef60ffc11ba83ad3946f85140a177 DependenciesID=fd096fdc74d89841e1b4f5d1b59321c5 StaticDependenciesID=de3e2fc72c22df7213ed8c7cea12ae7d 
+Asset Pipeline Refresh (id=e5f87a457f0e59c458548b706f3d384a): Total: 0.076 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b305ef03236bfd44eb7b2fa1cb368df1 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_Grey.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b305ef03236bfd44eb7b2fa1cb368df1' -> (Import Result ID: 'ddb300b4f1da0c457de54c268eaacb45') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=057779d5284832cca7141b19fdfff869 DependenciesID=9a6e16bcb262260e08468a1d7557df7a StaticDependenciesID=086dd75663b21238131a47f1a2353af6 
+Asset Pipeline Refresh (id=253474566c8a47545977ce3d1ac920fd): Total: 0.083 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 2e621378386e34240a640583409ec6c9 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_AccentStripe.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 2e621378386e34240a640583409ec6c9' -> (Import Result ID: '2a338f4ddbedf4a316b15457b46598d7') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=530a5720adbaac57fd604a011adb4073 DependenciesID=ac82640ed9b8455de1d29590a1da48d9 StaticDependenciesID=db3478d5abc87d97e9870044a845b2ff 
+Asset Pipeline Refresh (id=116e240d49063104aa00d3e2dcc8d5d3): Total: 0.079 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: aabeecb92b457dd4fad20b5ef3a8368d - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_Door.mat' with importer (NativeFormatImporter)
+Imported 'GUID: aabeecb92b457dd4fad20b5ef3a8368d' -> (Import Result ID: 'e6f234b67d04b633df20b38634f550c2') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=c9f91be92bb01239702c4604f9e9edc2 DependenciesID=f14fa4fb31b28af6a678e8d153b436aa StaticDependenciesID=d023721136158b4d8d71899aab430999 
+Asset Pipeline Refresh (id=79e62477417e088439ea21950c023bda): Total: 0.083 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: a3a1a84196beb6146b28eba8a0f4a94e - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_Roof.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a3a1a84196beb6146b28eba8a0f4a94e' -> (Import Result ID: 'aa00b484e547102f7e1c05eb757a633b') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=95263446689912d5dc268ccec6664f18 DependenciesID=6e4cbe2fb10d5b1a77166ad966f628a8 StaticDependenciesID=dd641467d29d7a088dc53774de7f303d 
+Asset Pipeline Refresh (id=4a7b322ac3010b5418f7eb024cb8dff7): Total: 0.091 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3230adf90346263419b7c5835bead28e - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_WindowGlass.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 3230adf90346263419b7c5835bead28e' -> (Import Result ID: '895e3265061c4b82dcfcb475fac0ab03') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=b4ba73101463f65be8094331693d0e7e DependenciesID=bf50a69bec3c468e2b838cf55e1d3675 StaticDependenciesID=dd2d503d2ecbc01285c4b5f05ba5b2ce 
+Asset Pipeline Refresh (id=ce067c03652f34344a9da5fc0ad61446): Total: 0.091 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ed33d4c89a8c06544944fb5db283a032 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_Seat.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ed33d4c89a8c06544944fb5db283a032' -> (Import Result ID: '772e66f4be34fb460c3dc8b82bd2cc1f') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=d44563b35d3c4ac287c448efa12f7fc3 DependenciesID=5a0194cef783dc85f11cc7dd25d03bfc StaticDependenciesID=18b98d925d6b7c17060a1dea12400bae 
+Asset Pipeline Refresh (id=4ee5604345beca748af784d8ff9e01e0): Total: 0.076 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: fcdd261993ec89e4494114f5f99619ba - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_InteriorWall.mat' with importer (NativeFormatImporter)
+Imported 'GUID: fcdd261993ec89e4494114f5f99619ba' -> (Import Result ID: 'f6d7db20f088656ab7bf1f7bb3fceb95') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=c937ffca102b6ec0e4b57edf861bd095 DependenciesID=6c57d15c8d6ff0016d8bf3ddbc9c0024 StaticDependenciesID=f220e3114a9b3b5ec14d805b031d9953 
+Asset Pipeline Refresh (id=72e3975705374a745bd2c6971265f0ba): Total: 0.101 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 92a2d56f5f365af4386a7d047563675c - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_CeilingLight.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 92a2d56f5f365af4386a7d047563675c' -> (Import Result ID: 'c6efd44c794430ea180ee4c3b649ac28') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=46b5c1a46a44baec1dae22c05144e048 DependenciesID=b705d67ea540544a35fbf1cf2f977709 StaticDependenciesID=54117403f030416627bab5bf57e0f5b8 
+Asset Pipeline Refresh (id=8c6e447776d6fd64d8083b1a77c1fbdf): Total: 0.091 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 89032f9cdf9bb6443899e8b181841182 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_LuggageRack.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 89032f9cdf9bb6443899e8b181841182' -> (Import Result ID: '34e5f29852a6503849e7f3c6744cb9b9') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=82e2323bf4e50c3e128b092823d5f9ee DependenciesID=086eb2570954b81279dab0f6e0e7270c StaticDependenciesID=406f9f1af9f44afd26b8f8eb8b48c8be 
+Asset Pipeline Refresh (id=c15de5216306fbe4e92339f236944524): Total: 0.091 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 117f743a96ea5b24e9890d8046ff4731 - Path: Assets/_Project/Art/Trains/Electric/WAP7/Indian_Passenger_Train.fbx' with importer (FBXImporter)
+Imported 'GUID: 117f743a96ea5b24e9890d8046ff4731' -> (Import Result ID: '239defba8eaa355622ca30dc7cfd04c9') in 0.336 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0e040387a4fc6386ca16ecf954e99ae3 DependenciesID=f92a86ed84256ff1d82e96fe0ca06931 StaticDependenciesID=e4cd555dbf396351db710ef4d0190734 
+
+Asset Pipeline Refresh (id=1ee0670646e32014aa814242cf48dfe0): Total: 0.461 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=14 ms, native=442 ms
+		Asset DB Callback time: managed=1 ms, native=1 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=967, non-scripts=1769
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.234ms
+	Scan: 38.634ms
+	Collect global state as custom dependencies: 1.458ms
+	OnSourceAssetsModified: 0.491ms
+	ProcessAssetsWithTransientArtifactChanges: 0.094ms
+	CategorizeAssets: 45.503ms
+	ImportOutOfDateAssets: 358.924ms (5.485ms without children)
+		ImportManagerImport: 343.056ms (5.948ms without children)
+		ReloadNativeAssets: 0.089ms
+		UnloadImportedAssets: 0.421ms
+		ReloadImportedAssets: 0.551ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.079ms
+		ImportSchedulerStart: 8.774ms
+	PostProcessAllAssets: 1.903ms
+		XRBuildSystem.XRAssetImported 0.188ms
+		ShaderAssetModifiedCallback 0.053ms
+		MonoPostProcessAllAssets: 1.327ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.504ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.154ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.104ms
+	PostAssetChangesProfiler: 1.373ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.108ms
+	PersistCurrentRevisions: 0.216ms
+	Untracked: 11.887ms
+
+Importing 'GUID: facdaa0cace90894bafb51cc6dc8f724 - Path: Assets/_Project/Prefabs/Trains/WAP7_Passenger_Train.prefab' with importer (PrefabImporter)
+Imported 'GUID: facdaa0cace90894bafb51cc6dc8f724' -> (Import Result ID: '09e9c658a6f5644c1355c6d32200c690') in 0.041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3779eea5ee5e6cb732ec48a6dc87561c DependenciesID=b78a1ff48e00fbbb6e22f644c06979e7 StaticDependenciesID=f1a16b7c50a052d305538da8a24b824f 
+Asset Pipeline Refresh (id=5fb1a886a9a2a9542b05668afd31ffa0): Total: 0.173 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[WAP7Importer] Report -> LocoParts:26, Coaches:8, Bogies:18, Wheels:38, Pantographs:2, Couplers:18, BoundsSize:(3.36, 6.21, 215.11)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+IndianRailSim.Editor.WAP7TrainImporter:BuildAndVerifyPrefab () (at Assets/_Project/Scripts/Editor/WAP7TrainImporter.cs:236)
+IndianRailSim.Editor.WAP7TrainImporter:ImportAndPrepare () (at Assets/_Project/Scripts/Editor/WAP7TrainImporter.cs:23)
+
+(Filename: Assets/_Project/Scripts/Editor/WAP7TrainImporter.cs Line: 236)
+
+Importing 'GUID: 20d2907587d2a094f941c38d0e99039a - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_Glass.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 20d2907587d2a094f941c38d0e99039a' -> (Import Result ID: '172b1fda0e9e7d9de8d51553fca588f8') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=5d2b6a84a89c54edaf985df5f4c94560 DependenciesID=4ea887ffd6d0789799223b8d4208e20a StaticDependenciesID=526edabda4bffc3df921e3c9173b9556 
+Importing 'GUID: 8094b05424aeb3745808f1e52d106892 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_DarkMetal.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 8094b05424aeb3745808f1e52d106892' -> (Import Result ID: '91a4189972305d0a0fb101508ad6123f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=4987fecc50175851a8d9668ef85d0760 DependenciesID=a454511ea341b5d7231e0f9d53830a7b StaticDependenciesID=63569eda10c5e22d26945a298c9b7f40 
+Importing 'GUID: b1e88ff7f37c1864b85502ceaa432002 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_Blue.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b1e88ff7f37c1864b85502ceaa432002' -> (Import Result ID: '0598ef97392677352d61b2a7dcd3ab15') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=d85ef60ffc11ba83ad3946f85140a177 DependenciesID=e1d2e69d3f76c7a37b411e483c44707e StaticDependenciesID=05228ef0c0882c7e04e15681340eea1b 
+Importing 'GUID: e1ebd5caabc973242a75f343f177b213 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_CabWall.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e1ebd5caabc973242a75f343f177b213' -> (Import Result ID: 'dc6d61dd6577818713abc3744417962f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=ae82b8664894f408a773559de7f328ca DependenciesID=854a5ffdc8d0f2686c72c733296b40e1 StaticDependenciesID=f4e0677813a01f388c7ef22cb64f9863 
+Importing 'GUID: 3230adf90346263419b7c5835bead28e - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_WindowGlass.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 3230adf90346263419b7c5835bead28e' -> (Import Result ID: '08ea34b1cfca568947b2e0598b850b77') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=b4ba73101463f65be8094331693d0e7e DependenciesID=854bf327cfdda7dfcb7f56b3370e6107 StaticDependenciesID=c708813a183593fa3093f9e404ef9bb5 
+Importing 'GUID: 62c36bdfc918433468e9c089b94a180e - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_Chrome.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 62c36bdfc918433468e9c089b94a180e' -> (Import Result ID: 'c19e98c7307067b1ec1fdfebb9a7d3a4') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=1fb7cf822daf9d5a16151c221d6b0a5d DependenciesID=d2b9f93fa1b274eedd9e232de2c3c97d StaticDependenciesID=1d71118e656b8c98e3b23b89ba7fe001 
+Importing 'GUID: 7203b2c969d8b0a4f91e0bed7b67bea0 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_Decals.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 7203b2c969d8b0a4f91e0bed7b67bea0' -> (Import Result ID: 'c75e9003aacd4ca98bebfd43793a8257') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=110565370264471b77177c58961e300e DependenciesID=99e02215390fdd46e689dadd0bd8ca7d StaticDependenciesID=7d60b9317434c7b528998589d68da241 
+Importing 'GUID: 92a2d56f5f365af4386a7d047563675c - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_CeilingLight.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 92a2d56f5f365af4386a7d047563675c' -> (Import Result ID: '33cec7b9104bac6aa31e36b5f57b424b') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=46b5c1a46a44baec1dae22c05144e048 DependenciesID=523986aba94c2c0da3e6235011554c52 StaticDependenciesID=9c3765a2f102b41c9c8753498d080c07 
+Importing 'GUID: f2664cddac047b04dba8febfeabe44ff - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_Rubber.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f2664cddac047b04dba8febfeabe44ff' -> (Import Result ID: '4359eedd77302ecc7c8debda2df3533c') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=66b7cf32ca26f9dab00100c636d926be DependenciesID=510af1c63c138ec9806d2903dca60b8d StaticDependenciesID=b06f73499cc60afbf1a31ee540166dd1 
+Importing 'GUID: a3a1a84196beb6146b28eba8a0f4a94e - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_Roof.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a3a1a84196beb6146b28eba8a0f4a94e' -> (Import Result ID: 'e5242ad122cf5fec066bf55892babfb0') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=95263446689912d5dc268ccec6664f18 DependenciesID=823f5918d6df2d34ac2f17d62df8de4a StaticDependenciesID=0aec4e000a99fdc02cffae46817dc55b 
+Importing 'GUID: b305ef03236bfd44eb7b2fa1cb368df1 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_Grey.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b305ef03236bfd44eb7b2fa1cb368df1' -> (Import Result ID: 'fec2ee3f57bfea87d1d94d424418743a') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=057779d5284832cca7141b19fdfff869 DependenciesID=959a0301280d4864202d2bf5a8cebcb1 StaticDependenciesID=af1c4b500aac1d5eabbe1ace14a376d6 
+Importing 'GUID: d449e509af4eada4a81ff75251698919 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_SignalRed.mat' with importer (NativeFormatImporter)
+Imported 'GUID: d449e509af4eada4a81ff75251698919' -> (Import Result ID: 'a40370a63aee57cd3470f56551cfa5a8') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=405d56854dda71d278a82270d2e16035 DependenciesID=54bfa5192a53b1740b428d8672c62227 StaticDependenciesID=3c70eb90ef3489a8806524806dd28c4b 
+Importing 'GUID: 954db27ad22806946aa8924237bd92b3 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_WheelSteel.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 954db27ad22806946aa8924237bd92b3' -> (Import Result ID: '6645de25648be240d995ade3cbfcfd82') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=69e48dd22f04b44ef109ee2fc36fa249 DependenciesID=5660594fea7aa43c7f5cdc87565afab0 StaticDependenciesID=30522e0c3e473d52f9fd26c1ae737621 
+Importing 'GUID: b56b195151a245a4495ede1d62a107fc - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_BlackMask.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b56b195151a245a4495ede1d62a107fc' -> (Import Result ID: 'bd0f13798f2c7bbe20254ea93c674112') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=292772405def2078e21ebae98f4272b7 DependenciesID=8fe5d93e8ebbff67a1705a9cc8d4584f StaticDependenciesID=69b6deeb9c0030302a8b0ffa95df5377 
+Importing 'GUID: f6f0cb70ec796b94599bb38557d12d56 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_SeatFabric.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f6f0cb70ec796b94599bb38557d12d56' -> (Import Result ID: '722bd43f21d0ca59db1bdb157a7bf8f1') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=810f44267f7e29d68dc0391425fc80fa DependenciesID=95f28ef0b79912a8dec8e67c43e73654 StaticDependenciesID=e80436785dea558c9518212d3259f21e 
+Importing 'GUID: a727360a3fdf3a8498481345e0fc3b66 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_AccentYellow.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a727360a3fdf3a8498481345e0fc3b66' -> (Import Result ID: '7088e14a0de6e16eae3e3c76326c710f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=786d9cc687e5ed295f8cfdcb16ef5bf6 DependenciesID=c4d9f0c23a4a8e857ea4d531227952bb StaticDependenciesID=9305e78741e146298ddecec0d65667ac 
+Importing 'GUID: b720d195e965f74428e84a7cff4bd2ee - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_HeadlightEmit.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b720d195e965f74428e84a7cff4bd2ee' -> (Import Result ID: 'c4f778dda31036eefecf6fe5f4612eff') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=9a5969f677577838ac44725854f76b4e DependenciesID=4b631cff9d33ecd55ad45591b3a9c2b8 StaticDependenciesID=135311b25adde5cd00e237fc05666388 
+Importing 'GUID: f719ce916a67b2648b8178a6437c9b8f - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_VentGrill.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f719ce916a67b2648b8178a6437c9b8f' -> (Import Result ID: '626e28cfa6eecf28da2b1c711a42a321') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=847ea1317f0a012222cf1e23f6164ca2 DependenciesID=0934b92748d84d59b4616ee159ab05fa StaticDependenciesID=566c708bcb05e8199183750acef760c7 
+Importing 'GUID: 380d1f6f54add5841886393ef56e006d - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_MarkerRed.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 380d1f6f54add5841886393ef56e006d' -> (Import Result ID: 'a3c77c3ae9dcfd6ec4c0db6d89b9ef1b') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=b974a5b2ee5a07dc59d1b6ceec1e72b4 DependenciesID=dc11d1c675ce14b2d27be3da3ebc9919 StaticDependenciesID=87a599e731bb5869a4645e6ebc91cb2a 
+Importing 'GUID: 89032f9cdf9bb6443899e8b181841182 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_LuggageRack.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 89032f9cdf9bb6443899e8b181841182' -> (Import Result ID: '1b2edff67ccfd8554e796181f0515d58') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=82e2323bf4e50c3e128b092823d5f9ee DependenciesID=414cb46634cbb5b5e713737614065139 StaticDependenciesID=f5e4d0c277effa491fa3a7fabbb2ea46 
+Importing 'GUID: e966077129d7be344a32ebcd5093cbc9 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_Copper.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e966077129d7be344a32ebcd5093cbc9' -> (Import Result ID: 'a20df53d97d165f99de195d7fddf7cd8') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=672702b20d4a73a910e569a40dd9e8f9 DependenciesID=ca3130e9a519d9d1302be4d755e0a234 StaticDependenciesID=01640a31438afbd9a478a5a550c0c370 
+Importing 'GUID: f9b836838559ff34e86a5391915d9617 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_Insulator.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f9b836838559ff34e86a5391915d9617' -> (Import Result ID: '46b9bcfedaaee80292fad183348f551a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e46d96d81dd1cf006d93602447b2fdf2 DependenciesID=2e8ac552be6bba8dcbd6c7078bd28843 StaticDependenciesID=e78c42b98ab5f57bfcb73bfea7815483 
+Importing 'GUID: 9a62a4c94c6428b4fbc0c5f837f4a095 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_BodyWhite.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9a62a4c94c6428b4fbc0c5f837f4a095' -> (Import Result ID: '363a113fdd6511a8fe3221471ee08e60') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=56a7f68689b60e572e7b9371bf7989d0 DependenciesID=91f4c961e1a24caf4a939d8b2ab0a6bc StaticDependenciesID=3cbd01aee498b5cf97cb58b92b83129e 
+Importing 'GUID: aabeecb92b457dd4fad20b5ef3a8368d - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_Door.mat' with importer (NativeFormatImporter)
+Imported 'GUID: aabeecb92b457dd4fad20b5ef3a8368d' -> (Import Result ID: 'e603d29bdc3999cf161702e07eb5dc0e') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=c9f91be92bb01239702c4604f9e9edc2 DependenciesID=f15bf96c41d2bafa519fc31923fbcbe0 StaticDependenciesID=1ab30784804b6f1b31867c7a1f3c6bd5 
+Importing 'GUID: cb33409a1a5b55d4793fcd8a88a0594a - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_GaugeEmit.mat' with importer (NativeFormatImporter)
+Imported 'GUID: cb33409a1a5b55d4793fcd8a88a0594a' -> (Import Result ID: '20ebb89d1b59c98cb319bf747960428b') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=4fba951dda635ac2b84daa8b4f30125c DependenciesID=8931a3823857539f78c0efe1e39557f2 StaticDependenciesID=a6d75917831df959d31af9d47f09c7c5 
+Importing 'GUID: fcdd261993ec89e4494114f5f99619ba - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_InteriorWall.mat' with importer (NativeFormatImporter)
+Imported 'GUID: fcdd261993ec89e4494114f5f99619ba' -> (Import Result ID: '640ea1e7a9457795c8cb508bcdaa0581') in 0.061 seconds [static dependencies only]. Details - ImportResultOutputID=c937ffca102b6ec0e4b57edf861bd095 DependenciesID=d968a9853880750eb579df81569eb519 StaticDependenciesID=38f35be56f8fbd29720e22dd3dbd2162 
+Importing 'GUID: ed33d4c89a8c06544944fb5db283a032 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_Seat.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ed33d4c89a8c06544944fb5db283a032' -> (Import Result ID: '6ee1d5a21199bcb426407a119d2c52a6') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=d44563b35d3c4ac287c448efa12f7fc3 DependenciesID=d0862640799e955a61a884b1ce4a7ff8 StaticDependenciesID=fcdfa0066e7bec3f7c68bb28cec7ee33 
+Importing 'GUID: 2e621378386e34240a640583409ec6c9 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_LHB_AccentStripe.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 2e621378386e34240a640583409ec6c9' -> (Import Result ID: '093d1071cdda2e51c107ff00795b6dc5') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=530a5720adbaac57fd604a011adb4073 DependenciesID=a4a89534dc2a40ab37c88acda50d4bef StaticDependenciesID=43993a68438691403b8754c48a0ed1a5 
+Importing 'GUID: 1f751d69ba7b7724fb1c528d613ddfba - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_CabLightEmit.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1f751d69ba7b7724fb1c528d613ddfba' -> (Import Result ID: '808124c4788bbecb38b4d8d8ee0a56a9') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=2646b15937b5956769d4193e2990acd2 DependenciesID=d5f8df66ccc2722ec890ae0e05cdb3db StaticDependenciesID=88f0fc75f77dc791bde5b1de4be4be81 
+Importing 'GUID: 3f2d62b4a7eab9440aca18a72581fdf3 - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_BogieGrey.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 3f2d62b4a7eab9440aca18a72581fdf3' -> (Import Result ID: '79dae9a33141ed522bd6f9becc70a4e8') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=98f3f509b96f9e414ad952907c2835cb DependenciesID=f1a5333d603d9bbc0fc310e2683faf64 StaticDependenciesID=f04e4c23e7d37dc3d2b62f509538e8ef 
+Importing 'GUID: 4fc3026abae2c864991c37c128df5edf - Path: Assets/_Project/Materials/Trains/WAP7/MAT_WAP7_ControlDesk.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 4fc3026abae2c864991c37c128df5edf' -> (Import Result ID: '1601662130b6b346fcd57e1e9af9afae') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=415a4e7f7ff65087e41542a4108e6be4 DependenciesID=d8d303700b97afb41077f33317714e5c StaticDependenciesID=7a5aeaf738b75562bee9a44841796cfb 
+
+Asset Pipeline Refresh (id=42d8facf63fe27c4fbd98c7ee52f6bcc): Total: 0.387 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=31 (actual=31, local cache=0, cache server=0)
+		Asset DB Process Time: managed=2 ms, native=305 ms
+		Asset DB Callback time: managed=74 ms, native=4 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=967, non-scripts=1770
+		Asset File Changes: new=0, changed=31, moved=0, deleted=0
+		Scan Filter Count: 36
+	ApplyChangesToAssetFolders: 0.414ms
+	Scan: 28.075ms
+	Collect global state as custom dependencies: 0.718ms
+	OnSourceAssetsModified: 0.128ms
+	CategorizeScriptCompilationAssets: 0.059ms
+	CategorizeAssets: 53.573ms
+	ImportOutOfDateAssets: 214.683ms (4.351ms without children)
+		ImportManagerImport: 201.039ms (27.637ms without children)
+			UpdateCategorizedAssets: 0.275ms
+		ReloadNativeAssets: 0.091ms
+		UnloadImportedAssets: 0.666ms
+		ReloadImportedAssets: 3.480ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.837ms
+		ImportSchedulerStart: 7.682ms
+	PostProcessAllAssets: 77.971ms
+		XRBuildSystem.XRAssetImported 0.375ms
+		ShaderAssetModifiedCallback 0.292ms
+		PostProcessCallbackCreateDeferredMaterials 0.172ms
+		ComputeShaderImportPostprocess 0.111ms
+		RaytracingShaderImportPostprocess 0.075ms
+		SpeedTreeImporter.PostprocessAllAssets 0.060ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 0.060ms
+		BlockShaderImporter.PostprocessAllAssets 0.051ms
+		MonoPostProcessAllAssets: 74.850ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 46.115ms
+			MaterialPostprocessor.OnPostprocessAllAssets 21.639ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 5.050ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.281ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.255ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.244ms
+			PostProcessor.OnPostprocessAllAssets 0.208ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.124ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.111ms
+			AssetChangedListener.OnPostprocessAllAssets 0.069ms
+	PostAssetChangesProfiler: 1.044ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.195ms
+	UnloadStreamsBegin: 0.259ms
+	PersistCurrentRevisions: 0.751ms
+	UnloadStreamsEnd: 0.469ms
+	Untracked: 8.948ms
+
+Asset Pipeline Refresh (id=3dc23ec8dfc0ba341a05610d540dd2a7): Total: 0.149 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[WAP7Importer] Import, URP material setup, and prefab creation completed.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+IndianRailSim.Editor.WAP7TrainImporter:ImportAndPrepare () (at Assets/_Project/Scripts/Editor/WAP7TrainImporter.cs:26)
+
+(Filename: Assets/_Project/Scripts/Editor/WAP7TrainImporter.cs Line: 26)
+
+[Licensing::Client] Successfully resolved entitlement details
+Batchmode quit successfully invoked - shutting down!
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Lathish V P-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Lathish V P channel disconnected successfully.
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

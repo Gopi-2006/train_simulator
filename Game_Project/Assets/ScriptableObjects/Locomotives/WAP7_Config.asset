@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75ad3d7ee94176d49a908ad53bdbf7d9, type: 3}
+  m_Name: WAP7_Config
+  m_EditorClassIdentifier: Assembly-CSharp::IndianRailSim.Core.VehicleConfig
+  vehicleId: WAP7_30285
+  displayName: WAP-7 Electric Locomotive
+  role: 0
+  tractionType: 0
+  lengthMeters: 20.56
+  massTons: 123
+  wheelRadiusMeters: 0.546
+  maxPowerKw: 4500
+  maxTractiveEffortKn: 322
+  maxSpeedKmh: 140
+  hasPantograph: 1
+  hasHeadlights: 1
+  hasDoors: 1
+  prefab: {fileID: 0}

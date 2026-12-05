@@ -1,0 +1,674 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 6656)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 20488)
+VBCSCompiler prewarm took 32.05 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/respin/6000.6.12f1-9a7125b7478e' branch; Version is '6000.6.12f1 (ab2f669eaf9f) revision 11218790'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Lathish V P" at "2026-12-05T14:51:24.401537Z"
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 24260 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-05T14:51:24Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 19284, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              e90ad3d626d64376967c639597e9925d
+  Correlation Id:          50d4d5a34fe7a1f450daa08803deb08f
+  External correlation Id: 3738680709554897646
+  Machine Id:              Q4XDepku75wmNbCsV4ig+EUbb3Y=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Lathish V P" (connect: 0.00s, validation: 0.00s, handshake: 0.11s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Lathish V P-notifications" at "2026-12-05T14:51:24.5159226Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469786510625-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.17s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+c:\Users\Lathish V P\Desktop\train simulator\Game_Project
+-executeMethod
+IndianRailSim.Editor.TrackSystemBuilder.BuildAllAndValidate
+-logFile
+c:\Users\Lathish V P\Desktop\train simulator\Game_Project\track_build.log
+Successfully changed project path to: c:\Users\Lathish V P\Desktop\train simulator\Game_Project
+C:/Users/Lathish V P/Desktop/train simulator/Game_Project
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [7232]  Target information:
+
+Player connection [7232]  * "[IP] 172.30.114.145 [Port] 55504 [Flags] 2 [Guid] 4186076657 [EditorId] 4186076657 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-P2P95OPA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [7232] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [7232] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-5620" after 0.7 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/Lathish V P/Desktop/train simulator/Game_ProjectUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.12f1 (ab2f669eaf9f)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Lathish V P/Desktop/train simulator/Game_Project/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3050 6GB Laptop GPU (ID=0x25ec)
+    Vendor:          NVIDIA
+    VRAM:            6001 MB
+    App VRAM Budget: 5233 MB
+    Driver:          32.0.15.9166
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56620
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.12f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.005565 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.768 seconds
+Domain Reload Profiling: 3048ms
+	BeginReloadAssembly (272ms)
+		CreateAndSetChildDomain (10ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (36ms)
+	initialDomainReloadingComplete (143ms)
+	LoadAllAssembliesAndSetupDomain (817ms)
+		LoadAssemblies (251ms)
+		TypeCache.Refresh (596ms)
+			TypeCache.ScanAssembly (561ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (1770ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (6ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (260ms)
+			ProcessInitializeOnLoadAttributes (302ms)
+			ProcessInitializeOnLoadMethodAttributes (775ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 43 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.inputsystem@1.20.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.splines@2.9.2 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.splines@c3dd4719f1ee)
+    com.unity.searcher@4.9.5 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.settings-manager@2.1.2 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.settings-manager@a15de55d281e)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.cinemachine@6.6.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.cinemachine@39083c3c55f9)
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.render-pipelines.universal@dd3d9560a6c5)
+    com.unity.ugui@2.6.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.ugui@94a7352bff9c)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.director@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.render-pipelines.core@14f9251f6659)
+    com.unity.shadergraph@17.6.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.shadergraph@807b608040c3)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.collections@c70d71c1212e)
+    com.unity.mathematics@1.4.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.test-framework@1.8.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.test-framework@2722643cd836)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.test-framework.performance@ea656cb418af)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\Lathish V P\Desktop\train simulator\Game_Project\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.31 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/Lathish V P/Desktop/train simulator/Game_Project
+DisplayProgressbar: Compiling Scripts
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\DotNetSdk\dotnet.exe "C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/Lathish V P/Desktop/train simulator/Game_Project
+ExitCode: 4 Duration: 1s143ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aE-inputdata.json
+[631/806    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra requires additional run (1.01 seconds), 1 items updated, 630 evaluated
+ExitCode: 0 Duration: 1s883ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/Lathish V P/Desktop/train simulator/Game_Project
+ExitCode: 0 Duration: 6s309ms
+Finished compiling graph: 809 nodes, 14691 flattened edges (12223 ToBuild, 118 ToUse), maximum node priority 940
+[403/806    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp
+[414/806    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.rsp
+[629/806    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[798/806    1s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\Camera\TrainCameraController.cs(37,40): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+[799/806    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Scripts\Editor\TrainSimulatorProjectSetup.cs(63,13): warning CS0618: 'PlayerSettings.SetApplicationIdentifier(BuildTargetGroup, string)' is obsolete: 'Use SetApplicationIdentifier(NamedBuildTarget buildTarget, string identifier) instead'
+
+Assets\Scripts\Editor\TrainSimulatorProjectSetup.cs(64,13): warning CS0618: 'PlayerSettings.SetApplicationIdentifier(BuildTargetGroup, string)' is obsolete: 'Use SetApplicationIdentifier(NamedBuildTarget buildTarget, string identifier) instead'
+
+Assets\Scripts\Editor\TrainSimulatorProjectSetup.cs(65,13): warning CS0618: 'PlayerSettings.SetApplicationIdentifier(BuildTargetGroup, string)' is obsolete: 'Use SetApplicationIdentifier(NamedBuildTarget buildTarget, string identifier) instead'
+
+Assets\Scripts\Editor\TrainSimulatorProjectSetup.cs(67,52): warning CS0618: 'AndroidSdkVersions.AndroidApiLevel24' is obsolete: 'Minimum supported Android API level is 26 (Android 8.0). Please use AndroidApiLevel26 or higher. This warning will become an error on a next release.'
+[800/806    3s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 149 defines and 324 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[801/806    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[802/806    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[803/806    3s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 147 defines and 351 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[804/806    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[805/806    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (6.12 seconds), 11 items updated, 806 evaluated
+Assets\Scripts\Camera\TrainCameraController.cs(37,40): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\Scripts\Editor\TrainSimulatorProjectSetup.cs(63,13): warning CS0618: 'PlayerSettings.SetApplicationIdentifier(BuildTargetGroup, string)' is obsolete: 'Use SetApplicationIdentifier(NamedBuildTarget buildTarget, string identifier) instead'
+Assets\Scripts\Editor\TrainSimulatorProjectSetup.cs(64,13): warning CS0618: 'PlayerSettings.SetApplicationIdentifier(BuildTargetGroup, string)' is obsolete: 'Use SetApplicationIdentifier(NamedBuildTarget buildTarget, string identifier) instead'
+Assets\Scripts\Editor\TrainSimulatorProjectSetup.cs(65,13): warning CS0618: 'PlayerSettings.SetApplicationIdentifier(BuildTargetGroup, string)' is obsolete: 'Use SetApplicationIdentifier(NamedBuildTarget buildTarget, string identifier) instead'
+Assets\Scripts\Editor\TrainSimulatorProjectSetup.cs(67,52): warning CS0618: 'AndroidSdkVersions.AndroidApiLevel24' is obsolete: 'Minimum supported Android API level is 26 (Android 8.0). Please use AndroidApiLevel26 or higher. This warning will become an error on a next release.'
+AssetDatabase: script compilation time: 12.274445s
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Importing 'GUID: 3b2539e8c3d3f344289db94a827222f0 - Path: Assets/_Project/Scripts/Track' with importer (DefaultImporter)
+Imported 'GUID: 3b2539e8c3d3f344289db94a827222f0' -> (Import Result ID: '331d9d6a374792d46e5cd0efa471ba1c') in 0.066 seconds [static dependencies only]. Details - ImportResultOutputID=d3e1323c94e15943a2ba874ac42baf87 DependenciesID=a33416a4202eae139c509cf40bacba25 StaticDependenciesID=7d074ca191da949d4cc698139b5c6177 
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.212 seconds
+Domain Reload Profiling: 5630ms
+	BeginReloadAssembly (968ms)
+		DisableScriptedObjects (76ms)
+		CreateAndSetChildDomain (277ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (42ms)
+	initialDomainReloadingComplete (138ms)
+	LoadAllAssembliesAndSetupDomain (1238ms)
+		LoadAssemblies (915ms)
+		TypeCache.Refresh (229ms)
+			TypeCache.ScanAssembly (209ms)
+		AnalyzeDomain (126ms)
+			BuildScriptInfoCaches (102ms)
+			ResolveRequiredComponents (21ms)
+	FinalizeReload (3214ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (326ms)
+			ProcessInitializeOnLoadAttributes (652ms)
+			ProcessInitializeOnLoadMethodAttributes (1239ms)
+			AfterProcessingInitializeOnLoad (42ms)
+			EditorAssembliesLoaded (253ms)
+		AwakeInstancesAfterBackupRestoration (83ms)
+Starting new worker id: 0 with log in C:/Users/Lathish V P/Desktop/train simulator/Game_Project/Logs/AssetImportWorkerHW0.log
+Importing 'GUID: d19f4f8a13b6edb48b986a47ec96402e - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapShadowMaskIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+
+Compiling Ray Tracing Shader "LightmapShadowMaskIntegration.urtshader", keywords = <no keywords>
+    finished in 0.01 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: d19f4f8a13b6edb48b986a47ec96402e' -> (Import Result ID: '72d2640dd3fc57c7a75df685c8322802') in 0.146 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f9dbb8878dee466bab04c5f04677b6a3 DependenciesID=aa1209ce2addb7cf82c22bdc156d86ac StaticDependenciesID=9fd4e9b2e1ad89e7cbffc601eff4d03f 
+Importing 'GUID: 737a1597422c12547a8714d76a9406ec - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapGBufferDebug.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapGBufferDebug.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 737a1597422c12547a8714d76a9406ec' -> (Import Result ID: '77445b03d6771df1c687b17341a6f8d7') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=61a731ec2e965af6509290db51c999bb DependenciesID=ea457736d450bb82628d6117ffa85b91 StaticDependenciesID=b513b01e29d0aa4d28825e4d4fb57fb4 
+Importing 'GUID: f32463968f29423cad25aee15a14b9f1 - Path: Packages/com.unity.render-pipelines.core/Runtime/Lighting/SurfaceCache/PunctualLightSampling.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "PunctualLightSampling.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: f32463968f29423cad25aee15a14b9f1' -> (Import Result ID: '2e44020172e0d88717e9e05ec3bbfb2e') in 0.037 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5b74dbdc3cda1a9e7247de717fb66efb DependenciesID=1b84cc75de30185d72350287590ad06a StaticDependenciesID=b63d74c4e924df89cb98a36e44fc1845 
+Importing 'GUID: 1451d029813b192429211be28181beab - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapNormalIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapNormalIntegration.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 1451d029813b192429211be28181beab' -> (Import Result ID: '14c959ddf450cad3180d1f5ce9c96658') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a878b954db6df32662d2c0ad29fce203 DependenciesID=fe6fcabde0bb4245f14d99b40d4177a8 StaticDependenciesID=5afd8eadeec03e368f74c3a5603c453d 
+Importing 'GUID: 94a070d33e408384bafc1dea4a565df9 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "TraceRenderingLayerMask.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 94a070d33e408384bafc1dea4a565df9' -> (Import Result ID: '249bae6465882620ac2ecd7e424265d7') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c1a9ea854ae7e96ca0081baf266dc629 DependenciesID=c77f0ef09528ea1917704d7528240164 StaticDependenciesID=25a592d065c9c4788553066128367c57 
+Importing 'GUID: 94a39d12848d8d64ca962a72b74e7c50 - Path: Packages/com.unity.render-pipelines.core/Runtime/Lighting/SurfaceCache/Estimation.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "Estimation.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 94a39d12848d8d64ca962a72b74e7c50' -> (Import Result ID: 'f4aa491f9562b859221ba626d80c4b0a') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=741477bbda30f1f699ecae921312bd84 DependenciesID=483843bf079c2f54afd39881da75d270 StaticDependenciesID=ffb0a11028fb7b99287455d15347e1d8 
+Importing 'GUID: f5ba4d424d4566249b3d94cf81a3e916 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapDirectDirectionalAndEnvironmentIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapDirectDirectionalAndEnvironmentIntegration.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: f5ba4d424d4566249b3d94cf81a3e916' -> (Import Result ID: '52218f4931aa2aa4bb12d00a2b9e8c4d') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dd585eb9a392fa4e54155f6209689958 DependenciesID=1260891b891b91ed2154dcfc9de9fe76 StaticDependenciesID=d4bdfd2147f181839dcd88d16b4cc45b 
+Importing 'GUID: 7624adbeb148b5c48ab5ab660cc2602a - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapIndirectIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapIndirectIntegration.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 7624adbeb148b5c48ab5ab660cc2602a' -> (Import Result ID: '008685a03228789b35f5a79d534485fc') in 0.044 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e7e45408151d6855ccd8951fa0bcbc6 DependenciesID=753d2a4cef13ec932fba32024b492d80 StaticDependenciesID=637eaa30376abb268136eb146f59c034 
+Importing 'GUID: 5951703b3d165764c95c653e98350884 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapDirectBRDFIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapDirectBRDFIntegration.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 5951703b3d165764c95c653e98350884' -> (Import Result ID: '7a194d238486f56822a3101605b75d97') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1a1b6702e73bc9eeedfcd351ad5c8a52 DependenciesID=c83ccfa14d55fcc33b278b2c7b1ffe49 StaticDependenciesID=059ad849da4bff5dcc29e3cff7813344 
+Importing 'GUID: 99ac6221b6ecd7b479be13e8b9866300 - Path: Packages/com.unity.render-pipelines.core/Tests/Editor/PathTracing/Shaders/TerrainRayMarchingTest.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "TerrainRayMarchingTest.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 99ac6221b6ecd7b479be13e8b9866300' -> (Import Result ID: 'fb958878e922e54ab5299d240b1a6829') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=36de46a95ca44b9876e23f3a54d4efff DependenciesID=3bd08ebcdcee6c603137ee396483082c StaticDependenciesID=9bd449fe018a48415143d373811214ef 
+Importing 'GUID: e9f4de6d1e07fb94f9a60d35b618f724 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapGBufferIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapGBufferIntegration.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: e9f4de6d1e07fb94f9a60d35b618f724' -> (Import Result ID: '816ac97f3b3caf9307ded9db5ff945aa') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0deb36c6fab18f678bb693ba995829c3 DependenciesID=9a6ccdfbe61ebba5850c719837e674df StaticDependenciesID=3c625e26646b7228663e0de2b2c1d69b 
+Importing 'GUID: 5a2a534753fbdb44e96c3c78b5a6999d - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/DynamicGI/DynamicGISkyOcclusion.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "DynamicGISkyOcclusion.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 5a2a534753fbdb44e96c3c78b5a6999d' -> (Import Result ID: 'f07386b85adf03b9891cc5bb89d94af3') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2aa8f8730f90ac43cc95acb14d83e933 DependenciesID=af23d04f6b74d83dfd9c3fa4b0c88040 StaticDependenciesID=72ee5fda06862b709c15f6cbb7db6f05 
+Importing 'GUID: 5bbebdef5916845478fcef13fa10d89f - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapDirectStochasticLightIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapDirectStochasticLightIntegration.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 5bbebdef5916845478fcef13fa10d89f' -> (Import Result ID: 'e977dc8ed150169e26bf6505bbfbf10a') in 0.038 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5f7c7b26263995153027a550e5f13987 DependenciesID=0c649d01c97cf6407dad1739464ff986 StaticDependenciesID=471ca71b6b19c4611a46691a7356c8a6 
+Importing 'GUID: 1c410815c01ce1d4d82c645c0cd45747 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapAOIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapAOIntegration.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 1c410815c01ce1d4d82c645c0cd45747' -> (Import Result ID: '89d6c284929cf19f58e4a4e7f69da8dd') in 0.035 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=57176e018260e661bc3a8bf7975e8466 DependenciesID=98f9dfb5a4247ea56d35b9b426d0d204 StaticDependenciesID=219d1b7269d01f2442d424f53e04d073 
+Importing 'GUID: 2c32233d92a2d0745930664c087c5c9a - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationValidity.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationValidity.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 2c32233d92a2d0745930664c087c5c9a' -> (Import Result ID: 'c5b87a6b0e3c5cf36c6dc871ea3f4af1') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f50b2352b33f23fef5dbefc3c9ef269a DependenciesID=d8b1fe711208be5281de983d4314c421 StaticDependenciesID=89ce6b5e76d568c473e42bb2e82d857d 
+Importing 'GUID: ace95ac84e213794891b4bd7c9b3c158 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapValidityIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapValidityIntegration.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: ace95ac84e213794891b4bd7c9b3c158' -> (Import Result ID: '0c83ac3676341b808b21fd74ce58cc7d') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3adc9b6b6f9b74bee96ce00bb12d9b07 DependenciesID=daae5bbe44386497ae40d935ebaef4e0 StaticDependenciesID=af3a8789fbe725883be9c99ebb7cf5e2 
+Importing 'GUID: 5ecdabd800f05984696f22ba95284516 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationIndirect.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationIndirect.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 5ecdabd800f05984696f22ba95284516' -> (Import Result ID: '467165270ef9c56af02f34dd42e1103e') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=790b9f2d059743c1f7629bb98d643732 DependenciesID=9ce0f791d82b06b0425b077c9d173592 StaticDependenciesID=1ad901001e2e557153e1de5753d25220 
+Importing 'GUID: 6e0b547bab30a804c8123974120d583f - Path: Packages/com.unity.render-pipelines.core/Tests/Runtime/PathTracing/PathIteratorTest.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "PathIteratorTest.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 6e0b547bab30a804c8123974120d583f' -> (Import Result ID: '80fa61aaddaa7a02b4599925b418f6d5') in 0.052 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ec47791e8598c6f4f57a22550cad82eb DependenciesID=cb4125bf43c55f9ee4651a50679cb7e4 StaticDependenciesID=e24ea404bb4dabe55ffbcaa7b840b299 
+Importing 'GUID: de3013e16d99f2746ab1735ec06a660b - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationOcclusion.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationOcclusion.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: de3013e16d99f2746ab1735ec06a660b' -> (Import Result ID: 'f67df2d569f25e3102c4f609c629a1da') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4ef1ce00aa6383b8cccecd38f2ff4c4b DependenciesID=cff30e9e7ea61ef0dccd514cee766d89 StaticDependenciesID=d23a0c4a2896e547ad436f2fd232bb27 
+Importing 'GUID: fe7f1a959d1d3f544a208b7e8805e6cd - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationDirectDirectionalAndEnvironment.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationDirectDirectionalAndEnvironment.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: fe7f1a959d1d3f544a208b7e8805e6cd' -> (Import Result ID: '1155bbcc70dc3f176c7f0be060e90d97') in 0.060 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7e6c367720f554cedc8db48c4d16bb65 DependenciesID=febe0f2bfe8656085ebd7ea0523cb10f StaticDependenciesID=b8525778ccd6bf87644fae631483c773 
+Importing 'GUID: 1f9bfe60b4ad75943a5281839c1a4e5c - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationDirectStochasticLight.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationDirectStochasticLight.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 1f9bfe60b4ad75943a5281839c1a4e5c' -> (Import Result ID: '66c83bb8b55cbb0cbe4fe99ac8528ff2') in 0.047 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0a96f71d0003c1e2ecbf027d84273a9a DependenciesID=09aea4456dfcd797265fa106dd20ed72 StaticDependenciesID=bb23e9aed0fe8778db1283cad6c57003 
+Importing 'GUID: ff2cbab5da58bf04d82c5f34037ed123 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/VirtualOffset/TraceVirtualOffset.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "TraceVirtualOffset.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: ff2cbab5da58bf04d82c5f34037ed123' -> (Import Result ID: '54662d3703b760322c42dd4861ab738b') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9558791254e123d175de1d12bb95c6df DependenciesID=7bc4d1139138aedbbb5b3c2af219e687 StaticDependenciesID=577fb2ca56f9c9cef1dba593cc7f61b6 
+
+Asset Pipeline Refresh (id=a99bee804e656784b8a9244580fd9b26): Total: 22.196 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=23 (actual=23, local cache=0, cache server=0)
+		Asset DB Process Time: managed=15 ms, native=5479 ms
+		Asset DB Callback time: managed=519 ms, native=1093 ms
+		Scripting: domain reloads=1, domain reload time=2643 ms, compile time=12278 ms, other=165 ms
+		Project Asset Count: scripts=968, non-scripts=1770
+		Asset File Changes: new=5, changed=5, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 316.661ms
+	ApplyChangesToAssetFolders: 4.836ms
+	Scan: 340.816ms
+	Collect global state as custom dependencies: 60.628ms
+	OnSourceAssetsModified: 1.393ms
+	CategorizeScriptCompilationAssets: 50.630ms
+	ProcessAssetsWithTransientArtifactChanges: 127.524ms
+	CategorizeAssets: 177.767ms
+	CompileScripts: 12278.337ms
+	ImportOutOfDateAssets: 4282.590ms (3226.626ms without children)
+		ImportManagerImport: 1022.082ms (10.799ms without children)
+			UpdateCategorizedAssets: 4.198ms
+		ReloadNativeAssets: 0.061ms
+		UnloadImportedAssets: 3.603ms
+		ReloadImportedAssets: 4.288ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.223ms
+		ImportSchedulerStart: 28.976ms
+	PostProcessAllAssets: 1297.085ms
+		RaytracingShaderImportPostprocess 415.986ms
+		ComputeShaderImportPostprocess 356.623ms
+		VCAutoAddAssetPostprocess 1.698ms
+		VersionControlSettings.HiddenFilePostprocess 1.169ms
+		XRBuildSystem.XRAssetImported 0.303ms
+		ShaderAssetModifiedCallback 0.214ms
+		PostProcessCallbackCreateDeferredMaterials 0.159ms
+		AssemblyValidation.PostprocessAllAssets 0.084ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 0.057ms
+		SpeedTreeImporter.PostprocessAllAssets 0.056ms
+		MonoPostProcessAllAssets: 516.480ms
+			AssetPostprocessor.OnPostprocessAllAssets 262.344ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 99.091ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 24.692ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 16.665ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 12.703ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 11.484ms
+			SyncVS.PostprocessSyncProject 7.066ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 6.006ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 4.487ms
+			AssetChangedListener.OnPostprocessAllAssets 4.062ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 4.038ms
+			MaterialPostprocessor.OnPostprocessAllAssets 3.079ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.970ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.867ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 1.797ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.188ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 1.164ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.137ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 1.027ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.905ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.670ms
+			PostProcessor.OnPostprocessAllAssets 0.654ms
+			CinemachineSettings.OnPostprocessAllAssets 0.632ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.607ms
+			AssetEvents.OnPostprocessAllAssets 0.573ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.535ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.498ms
+			DomainReloadProcessor.OnPostprocessAllAssets 0.421ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.375ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.345ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.332ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.313ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.286ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.207ms
+	PostAssetChangesProfiler: 4.677ms
+	UnloadStreamsBegin: 2.445ms
+	PersistCurrentRevisions: 0.295ms
+	GenerateScriptTypeHashes: 3.000ms
+	GenerateScriptTypeSerializationHashes: 5.567ms
+	Untracked: 3176.580ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 60.065ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Indian Railway Train Simulator
+Unloading 87 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4129 unused Assets / (8.8 MB). Loaded Objects now: 5012.
+Memory consumption went from 347.8 MB to 339.0 MB.
+Total: 35.872600 ms (FindLiveObjects: 0.878600 ms CreateObjectMapping: 0.932800 ms MarkObjects: 22.161400 ms  DeleteObjects: 11.586000 ms)
+
+Importing 'GUID: 4231836a947070948bc49707efccb2dd - Path: Assets/_Project/Scenes' with importer (DefaultImporter)
+Imported 'GUID: 4231836a947070948bc49707efccb2dd' -> (Import Result ID: 'abb41775d78bfcd860af41f429635325') in 0.011 seconds [static dependencies only]. Details - ImportResultOutputID=43f7550930a5979e50d4a83de44083d3 DependenciesID=32c893b56730ce511ead28bacd94d9c3 StaticDependenciesID=12200cda53c3d37ef92ebe199a299169 
+Importing 'GUID: 74b738c8d1ecfc341b373d34a368553b - Path: Assets/_Project/Prefabs/Track' with importer (DefaultImporter)
+Imported 'GUID: 74b738c8d1ecfc341b373d34a368553b' -> (Import Result ID: '347ccf446e2af06e96c898e86eb67148') in 0.013 seconds [static dependencies only]. Details - ImportResultOutputID=b3066370c8cb510ac9f41eb71dec6192 DependenciesID=9f59c7e57ec655994a1ec0b8e9e8c339 StaticDependenciesID=bcadcc3f7f1a76334dd018d594b7e6b8 
+Importing 'GUID: 489c2ff232b63e0449ca15a26e7907e5 - Path: Assets/_Project/Materials/Track' with importer (DefaultImporter)
+Imported 'GUID: 489c2ff232b63e0449ca15a26e7907e5' -> (Import Result ID: '96086510c5d7a99fd6fc293b31a8b0f7') in 0.029 seconds [static dependencies only]. Details - ImportResultOutputID=d80af9716c3e5332ec6e00ab125bd971 DependenciesID=9433c709e838ddb8992bd798fb537e76 StaticDependenciesID=bf440f2c37a3f37bd872d63733d72f1e 
+Importing 'GUID: 7554afa2b343e254fb239be48c05347c - Path: Assets/_Project/Prefabs/Track/Modules' with importer (DefaultImporter)
+Imported 'GUID: 7554afa2b343e254fb239be48c05347c' -> (Import Result ID: '2a21841d3b2f93ca7fda6c9b6d75bd79') in 0.014 seconds [static dependencies only]. Details - ImportResultOutputID=2885fa83aebf6992a8c478256d410e7d DependenciesID=a19e3a2ef981aa389f449cec414f2267 StaticDependenciesID=651e79c707547c077783c497d6bd7823 
+Importing 'GUID: 064949c93f035f44e96fcd4630c13db7 - Path: Assets/_Project/Prefabs/Track/Components' with importer (DefaultImporter)
+Imported 'GUID: 064949c93f035f44e96fcd4630c13db7' -> (Import Result ID: 'f425503400cc2db526b3945cfb34f090') in 0.012 seconds [static dependencies only]. Details - ImportResultOutputID=f2579b481b86a41d2fac36c71e5bb6d6 DependenciesID=8e6c75b6b4e17e7b83227ace68d38f87 StaticDependenciesID=ba5afc8f0b91c65faaf8406801629cb4 
+
+Asset Pipeline Refresh (id=b522eded1bfb932428f0f7df50a0790b): Total: 0.560 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=5 (actual=5, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=548 ms
+		Asset DB Callback time: managed=8 ms, native=2 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=973, non-scripts=1770
+		Asset File Changes: new=5, changed=5, moved=0, deleted=0
+		Scan Filter Count: 0
+	ApplyChangesToAssetFolders: 0.173ms
+	Scan: 72.319ms
+	Collect global state as custom dependencies: 1.410ms
+	OnSourceAssetsModified: 1.188ms
+	ProcessAssetsWithTransientArtifactChanges: 0.118ms
+	CategorizeAssets: 109.319ms
+	ImportOutOfDateAssets: 153.210ms (28.285ms without children)
+		ImportManagerImport: 83.228ms (0.568ms without children)
+			UpdateCategorizedAssets: 0.072ms
+		UnloadImportedAssets: 0.336ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.230ms
+		ImportSchedulerStart: 40.077ms
+	PostProcessAllAssets: 8.110ms
+		XRBuildSystem.XRAssetImported 0.783ms
+		VersionControlSettings.HiddenFilePostprocess 0.230ms
+		MonoPostProcessAllAssets: 6.669ms
+			AssetPostprocessor.OnPostprocessAllAssets 5.366ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.333ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.218ms
+			PostProcessor.OnPostprocessAllAssets 0.078ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.058ms
+	PostAssetChangesProfiler: 1.555ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.198ms
+	PersistCurrentRevisions: 0.294ms
+	Untracked: 71.720ms
+
+Importing 'GUID: a9f8412b01c69e944b860064b920ece0 - Path: Assets/_Project/Materials/Track/MAT_Track_RailSteel.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a9f8412b01c69e944b860064b920ece0' -> (Import Result ID: '6a46792486b4dcc267ffb281b11b08bd') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=009ee634185885156768646cc962bd60 DependenciesID=d920b6bcc3f21b4a15aea8fa38484b3a StaticDependenciesID=18a28b7bea1b359313b62dd2d459b831 
+Asset Pipeline Refresh (id=a0ee5f8b29337ac47bd26190a5b789f3): Total: 0.204 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 01c7c34887663654ca83f1018a3cc781 - Path: Assets/_Project/Materials/Track/MAT_Track_ConcreteSleeper.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 01c7c34887663654ca83f1018a3cc781' -> (Import Result ID: '238ee78ef9a992598388aab6651b6de5') in 0.044 seconds [static dependencies only]. Details - ImportResultOutputID=49554ff6ca7317d15865efd2045c5788 DependenciesID=65f7d51e242ca018af099f740a68c1da StaticDependenciesID=af47bf3637e528e6d3d31746f485cebc 
+Asset Pipeline Refresh (id=ced6761cd161b184a80a52e885c087a8): Total: 0.206 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: a8efa13c38638974d8958c770a80788e - Path: Assets/_Project/Materials/Track/MAT_Track_WoodSleeper.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a8efa13c38638974d8958c770a80788e' -> (Import Result ID: '0e47861260b565732593aaa1f91401d1') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=9aa37422e15aa76b863b9a781ce0f87e DependenciesID=9e088941c7aaebcb37af188f45813c51 StaticDependenciesID=7d397d4d4d7e8749082a82db8d1d44a0 
+Asset Pipeline Refresh (id=9c47eabf71d766c4885c712456a863c3): Total: 0.236 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b178ebdcd884c4540ade7da75623334c - Path: Assets/_Project/Materials/Track/MAT_Track_Ballast.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b178ebdcd884c4540ade7da75623334c' -> (Import Result ID: 'eeffd75a84d14908f3c2e227ce6836cf') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=a8c1820b00a35bb103ac75610c77136d DependenciesID=b5ae7dca0a99ca7d814e3a61b011e747 StaticDependenciesID=d939ec868578952d7d8fe4fd2495eb3f 
+Asset Pipeline Refresh (id=dc9060ad53b0c2e498c15d4b0d3e51d3): Total: 0.294 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 4cdcdbf209ca1ac4c94481cebbddf75b - Path: Assets/_Project/Materials/Track/MAT_Track_Fastener.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 4cdcdbf209ca1ac4c94481cebbddf75b' -> (Import Result ID: '83458ecfef49fa87f35bc12c6957888c') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=f233a23d555ba35af17458e08b5d86de DependenciesID=bac843a85676599c8964bd6eb56a0fc9 StaticDependenciesID=daabaf621e7237228a130d48fb8cad68 
+Asset Pipeline Refresh (id=1dc95b36c449ba1428f09007fea75b59): Total: 0.164 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e1a06a55160824745bc9619da2d77e82 - Path: Assets/_Project/Materials/Track/MAT_Track_Platform.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e1a06a55160824745bc9619da2d77e82' -> (Import Result ID: 'd30ef19a6696361e20e51a65c9acf1e1') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=7e8a11205992281ce114a4fd2acff577 DependenciesID=57165f6d0dcd3f187ceb20db020a617d StaticDependenciesID=c3698f30b3b2d3e014ecf3bdf30837c5 
+Asset Pipeline Refresh (id=a9c36b9eed47d0f4d9b38fe1e6e636a5): Total: 0.206 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 1bc8e0a10ffa20c4282d77ea66ac07fa - Path: Assets/_Project/Materials/Track/MAT_Track_SafetyYellow.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1bc8e0a10ffa20c4282d77ea66ac07fa' -> (Import Result ID: 'e0ed8f22a937df0f8b3558737f9a32f3') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=42b44dd3611772e535b200feb81ce6bd DependenciesID=e89623c0f2ccaaebfa75978daa70029f StaticDependenciesID=6e083f8960abf862eddd2308a1629e01 
+Asset Pipeline Refresh (id=c98ec731bf99a75499224e629023c82e): Total: 0.198 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 254f1134a46a14c4ca526612e0300a61 - Path: Assets/_Project/Materials/Track/MAT_Track_BufferStop.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 254f1134a46a14c4ca526612e0300a61' -> (Import Result ID: '9c144b47dee020f3e2d7274bfc7deb99') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=4bf2f140dc21b545fabb85fff86718b7 DependenciesID=ea9de6e5b23e62cb07cfb42cacfc3f2e StaticDependenciesID=87f7e4f46cbf5614375fb261f6524a00 
+Asset Pipeline Refresh (id=07da051324b61a7489de48350980bc5a): Total: 0.179 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e9a4a97d601a4494bb8221ee7d11ebd9 - Path: Assets/_Project/Materials/Track/MAT_Track_Ground.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e9a4a97d601a4494bb8221ee7d11ebd9' -> (Import Result ID: '0dbe0eab2fd8dca258b58bf01a2658f7') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=a0256be1c59f2504da2444dea19a898f DependenciesID=b61cb8b7228438561b27a9d70549a4d9 StaticDependenciesID=1f16081bfb383e326d1f0dfc8bd0424d 
+Asset Pipeline Refresh (id=9e5065e5533eacb42bb6b99dede36af9): Total: 0.267 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: cdf6355b102442c43bdb9c41ad10304f - Path: Assets/_Project/Prefabs/Track/Components/Rail_Section_10m.prefab' with importer (PrefabImporter)
+Imported 'GUID: cdf6355b102442c43bdb9c41ad10304f' -> (Import Result ID: 'd47d24a2080b8615681c9d7ba76e3838') in 0.015 seconds [static dependencies only]. Details - ImportResultOutputID=cff2caf46f9062598758d7cf284af722 DependenciesID=c9b44812d8003410505812abfa946d1c StaticDependenciesID=e934ae414f18b4a66ff3d05dd5fdd7a9 
+Asset Pipeline Refresh (id=ef720b9bf2b5c95459979b8f0e3cf8b3): Total: 0.125 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 63e28669beed8d5468fc6b02542f5aaf - Path: Assets/_Project/Prefabs/Track/Components/Concrete_Sleeper.prefab' with importer (PrefabImporter)
+Imported 'GUID: 63e28669beed8d5468fc6b02542f5aaf' -> (Import Result ID: '55e0fe1fc136bc042dfee062e9fade29') in 0.064 seconds [static dependencies only]. Details - ImportResultOutputID=c39e2daf376c13d832ad16c9431f4d26 DependenciesID=ff9e1b84bd84796b588e3e3fe3c7f30b StaticDependenciesID=02c1ef7306980c995a544019267fe67d 
+Asset Pipeline Refresh (id=e92aeb5e95292774791d2bd8d94a9457): Total: 0.195 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 26bf6f490945ce240b131407642b6f3f - Path: Assets/_Project/Prefabs/Track/Components/Wooden_Sleeper.prefab' with importer (PrefabImporter)
+Imported 'GUID: 26bf6f490945ce240b131407642b6f3f' -> (Import Result ID: '530900e309a889768861d7c87d4137c3') in 0.033 seconds [static dependencies only]. Details - ImportResultOutputID=870b0458661548005ede72532e406a77 DependenciesID=ddcce6786e976987bca4c9a4e42c20d8 StaticDependenciesID=ee2067282b072f698b7d34fcb560f1d2 
+Asset Pipeline Refresh (id=160f6cd0f1c58834588f1b66f35373d0): Total: 0.174 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ded3169242c89f04f8d323399d6573be - Path: Assets/_Project/Prefabs/Track/Components/Ballast_Bed_10m.prefab' with importer (PrefabImporter)
+Imported 'GUID: ded3169242c89f04f8d323399d6573be' -> (Import Result ID: '8df34f4dd80fa9941bc72c6a01068d34') in 0.021 seconds [static dependencies only]. Details - ImportResultOutputID=7f42e325eb9a30d80f005134778d3313 DependenciesID=41c7b8bf39bdcb77954c6f7a66ef44d0 StaticDependenciesID=8e36be968c7bcc90bb4c0b2c7e8a7eaf 
+Asset Pipeline Refresh (id=3dd36f378b03a154eb40d9a559bff443): Total: 0.135 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 08e9a6f8a423ddf438c7276f33be84ea - Path: Assets/_Project/Prefabs/Track/Components/Rail_Joint_Fishplate.prefab' with importer (PrefabImporter)
+Imported 'GUID: 08e9a6f8a423ddf438c7276f33be84ea' -> (Import Result ID: 'cb3bf751268b31b20e6609bb3bede960') in 0.025 seconds [static dependencies only]. Details - ImportResultOutputID=605b9ef66113f6bf81a301d31b89fde0 DependenciesID=8780300c02adf4d440e56f8d0ff01d02 StaticDependenciesID=80df81f0c00b4d9749e65cbbe49d1c76 
+Asset Pipeline Refresh (id=cf6b6197e62d9284692a9fbb954f8b5b): Total: 0.213 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 31f63660851736e41ba5d10abb6120da - Path: Assets/_Project/Prefabs/Track/Components/Track_Fastener_Clip.prefab' with importer (PrefabImporter)
+Imported 'GUID: 31f63660851736e41ba5d10abb6120da' -> (Import Result ID: 'fdb6f93a5a6d50c4876d00ed00579aa9') in 0.016 seconds [static dependencies only]. Details - ImportResultOutputID=bc78586987952084fd50d55d4deb07fe DependenciesID=f722c011eca02608a19010e586e7ab39 StaticDependenciesID=68294b53d0b13e6886ab9281d7f5723e 
+Asset Pipeline Refresh (id=25334ac569d04d24db39c0553619cf17): Total: 0.128 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 38632dbb04bf8b249a4ee5dbd8fab29f - Path: Assets/_Project/Prefabs/Track/Components/Track_End_Buffer.prefab' with importer (PrefabImporter)
+Imported 'GUID: 38632dbb04bf8b249a4ee5dbd8fab29f' -> (Import Result ID: '4a3307406e0cb63da82a210b9765574a') in 0.029 seconds [static dependencies only]. Details - ImportResultOutputID=43b0af93fbb14c288ab1a13f206815d9 DependenciesID=5b5353674d120445ac76048a572c2e09 StaticDependenciesID=5b5e962b52c5f6ca874bc3f9ceca3671 
+Asset Pipeline Refresh (id=a931f07418a3550478a92d9e20592741): Total: 0.168 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f1373b27d05bf564b98de6b42462eef6 - Path: Assets/_Project/Prefabs/Track/Modules/Track_Straight_20m.prefab' with importer (PrefabImporter)
+Imported 'GUID: f1373b27d05bf564b98de6b42462eef6' -> (Import Result ID: 'ddc6795b82ea0bba6949741c3606f028') in 0.079 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e4057740a805e9e15be368b8dca48572 DependenciesID=009c0787555c9c5cdc8b187192544fee StaticDependenciesID=fc4cec0a17483ce6f481f9cfe5bed76a 
+Asset Pipeline Refresh (id=d18e1ee58276fc648a62725b49f74c82): Total: 0.241 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 33e57ac18008c6842b769de03587d254 - Path: Assets/_Project/Prefabs/Track/Modules/Track_Curve_R300_15deg.prefab' with importer (PrefabImporter)
+Imported 'GUID: 33e57ac18008c6842b769de03587d254' -> (Import Result ID: '5dfede216a7205f68124e772a5f2a3fc') in 0.081 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0fc8b767dfeecfa287fe7c9b45ea3903 DependenciesID=fdfefeac48f4f3d82253db3e8f8cf877 StaticDependenciesID=de6a48f746fccb55a496d955eca8a9ae 
+Asset Pipeline Refresh (id=802d6988607e27c4ebefcf51f9c7bc0e): Total: 0.286 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: a5e73394af2c276438bb0ba27e55b506 - Path: Assets/_Project/Prefabs/Track/Modules/Track_Turnout_Left.prefab' with importer (PrefabImporter)
+Imported 'GUID: a5e73394af2c276438bb0ba27e55b506' -> (Import Result ID: 'a5c77b750c6c2072926cfebb0da88358') in 0.073 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fdb180eaf0097e5e1be1b052417d89c5 DependenciesID=55a1ea7addaf62a8be27a13982630471 StaticDependenciesID=a953e37e67a4cee91d38f80ddd945bda 
+Asset Pipeline Refresh (id=e83a31adfa4e917488ec0abbfbd5d4a0): Total: 0.273 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ce79db30ba35d694a9127c0a2276129d - Path: Assets/_Project/Prefabs/Track/Modules/Track_Turnout_Right.prefab' with importer (PrefabImporter)
+Imported 'GUID: ce79db30ba35d694a9127c0a2276129d' -> (Import Result ID: 'd9feb1c4e9f7d45eae02128518d8c015') in 0.097 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7565053e9dc26d9016aa21f8079e3479 DependenciesID=d9a95f24b1e8173a59ca1f822adf5252 StaticDependenciesID=0c4f977910822807f8cb031b39993b1b 
+Asset Pipeline Refresh (id=95cc9803a26b0af49b7cd093695be906): Total: 0.248 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 01c47cfd71b558345a51a128f9560e27 - Path: Assets/_Project/Prefabs/Track/Modules/Track_Double_20m.prefab' with importer (PrefabImporter)
+Imported 'GUID: 01c47cfd71b558345a51a128f9560e27' -> (Import Result ID: 'db82e18827b5a747cc3ea8478cfafe09') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f22c8bfac36f63b5b7db5723ca93353a DependenciesID=5a09c4a63eccfff895ffdabf94936a40 StaticDependenciesID=b845a35410ca5ca02f504a12919792b7 
+Asset Pipeline Refresh (id=e737569931566c243a519cfc7e0f0563): Total: 0.209 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 8188121b3d47c8b4a9559fe8c8a5b56d - Path: Assets/_Project/Prefabs/Track/Modules/Track_Yard_Parallel.prefab' with importer (PrefabImporter)
+Imported 'GUID: 8188121b3d47c8b4a9559fe8c8a5b56d' -> (Import Result ID: '8d30c08909cda8bebb09e875756d2832') in 0.124 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d2d6b67516afbf39dd72781bee57846a DependenciesID=0b8290e06d3491267547a0dc0158742a StaticDependenciesID=77b67cbcd35772470841eebec8aa7cff 
+Asset Pipeline Refresh (id=cdbd3b932985c3c41bbd8cd80eb6f968): Total: 0.280 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: c2a7ca57af60d574fabc0354ce5cc23c - Path: Assets/_Project/Prefabs/Track/Modules/Track_Platform_Side.prefab' with importer (PrefabImporter)
+Imported 'GUID: c2a7ca57af60d574fabc0354ce5cc23c' -> (Import Result ID: '8d402f4e35054f84f6f5189e40c21912') in 0.071 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b34ce90d1869bd05d85650bee47346fe DependenciesID=8acbfd55f214f8d6a2ae20da45fae7c6 StaticDependenciesID=1f47537331abec40d150b24ae34d62ee 
+Asset Pipeline Refresh (id=93bc98a6c205ed94fbbfa61ade845a5d): Total: 0.178 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6823 unused Assets / (3.4 MB). Loaded Objects now: 5031.
+Memory consumption went from 327.1 MB to 323.7 MB.
+Total: 19.977700 ms (FindLiveObjects: 1.440100 ms CreateObjectMapping: 1.177800 ms MarkObjects: 11.052100 ms  DeleteObjects: 5.842000 ms)
+
+Importing 'GUID: 01c7c34887663654ca83f1018a3cc781 - Path: Assets/_Project/Materials/Track/MAT_Track_ConcreteSleeper.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 01c7c34887663654ca83f1018a3cc781' -> (Import Result ID: '6ba197586048df827d1b6b275b3258db') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=49554ff6ca7317d15865efd2045c5788 DependenciesID=a24c1a19b2badbc959383a3709b703be StaticDependenciesID=414fe59343d6fdcf925443e3e899cfa4 
+Importing 'GUID: b178ebdcd884c4540ade7da75623334c - Path: Assets/_Project/Materials/Track/MAT_Track_Ballast.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b178ebdcd884c4540ade7da75623334c' -> (Import Result ID: '0878e647d4206a38974b39424d463906') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=a8c1820b00a35bb103ac75610c77136d DependenciesID=5b516e93373c4712a2dff0739b1a28c0 StaticDependenciesID=f72443b67b9d0dd4ffb2b8980b6e1ee3 
+Importing 'GUID: e1a06a55160824745bc9619da2d77e82 - Path: Assets/_Project/Materials/Track/MAT_Track_Platform.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e1a06a55160824745bc9619da2d77e82' -> (Import Result ID: '1671e0afcf8180089cebd0ca8575f641') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=7e8a11205992281ce114a4fd2acff577 DependenciesID=3fe01abd1d99b29e47a90359e7f13717 StaticDependenciesID=c127d769677698f91782a3fd77a0151d 
+Importing 'GUID: 254f1134a46a14c4ca526612e0300a61 - Path: Assets/_Project/Materials/Track/MAT_Track_BufferStop.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 254f1134a46a14c4ca526612e0300a61' -> (Import Result ID: 'b7928ab7fb383602508f1dce40c4cf30') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=4bf2f140dc21b545fabb85fff86718b7 DependenciesID=e71d7a4439309ca371ad0fadf118e433 StaticDependenciesID=de0050994134befce74648390abd432e 
+Importing 'GUID: a8efa13c38638974d8958c770a80788e - Path: Assets/_Project/Materials/Track/MAT_Track_WoodSleeper.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a8efa13c38638974d8958c770a80788e' -> (Import Result ID: 'd1eedeeab569621cf618c369331749a9') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=9aa37422e15aa76b863b9a781ce0f87e DependenciesID=0a5cd80a658eeb58c29b5032d7c5f670 StaticDependenciesID=e6e712ff9071830cbb4800203f99dcd7 
+Importing 'GUID: a9f8412b01c69e944b860064b920ece0 - Path: Assets/_Project/Materials/Track/MAT_Track_RailSteel.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a9f8412b01c69e944b860064b920ece0' -> (Import Result ID: 'f2d4f4994ef6122e6b62e454d00c6eff') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=009ee634185885156768646cc962bd60 DependenciesID=18da82e7e2747a68794292b6fe7b0c34 StaticDependenciesID=23154d2a6d81ba95feb423a3beba3e6c 
+Importing 'GUID: e9a4a97d601a4494bb8221ee7d11ebd9 - Path: Assets/_Project/Materials/Track/MAT_Track_Ground.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e9a4a97d601a4494bb8221ee7d11ebd9' -> (Import Result ID: '91cb28392fa8f155a3ea751ada4129f8') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=a0256be1c59f2504da2444dea19a898f DependenciesID=061fb2d9318e43014553c3273fa185de StaticDependenciesID=93214b28e6c2f0e7e56b6513b1002301 
+Importing 'GUID: 1bc8e0a10ffa20c4282d77ea66ac07fa - Path: Assets/_Project/Materials/Track/MAT_Track_SafetyYellow.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1bc8e0a10ffa20c4282d77ea66ac07fa' -> (Import Result ID: 'f23ec10d1fb80aecc47a9a5c310d4494') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=42b44dd3611772e535b200feb81ce6bd DependenciesID=7d37779874ba9fea8b9b7c5f23000c51 StaticDependenciesID=705bee1d611a26abad38a4b13cb73a1d 
+Importing 'GUID: 4cdcdbf209ca1ac4c94481cebbddf75b - Path: Assets/_Project/Materials/Track/MAT_Track_Fastener.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 4cdcdbf209ca1ac4c94481cebbddf75b' -> (Import Result ID: 'e1b9e955e3459aa7e865e9731dbe7b20') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=f233a23d555ba35af17458e08b5d86de DependenciesID=f7a0bb6a3916dff9f44ad412dbd5d5cb StaticDependenciesID=5c8b3803c238d8327d90697754ecea77 
+Asset Pipeline Refresh (id=3a5e155f284ca1a40a2cd9427377f492): Total: 0.168 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: bdc656b75f2deff43a9ef6abd659d180 - Path: Assets/_Project/Scenes/Track_Test.unity' with importer (DefaultImporter)
+Imported 'GUID: bdc656b75f2deff43a9ef6abd659d180' -> (Import Result ID: '1873699f1851352c59ea35945ce54cb6') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=fbed13a4721c66e0ebcd8b9d527efc0c DependenciesID=1ad137c726feb0d93ab0c756358bf5fb StaticDependenciesID=cd4fb0bc6db2f2886593d6548c53eb29 
+Asset Pipeline Refresh (id=8ec067816c296a04fa445b17ad7134e6): Total: 0.117 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=d17f7c4c776a5ca40a632f6b0006923c): Total: 0.024 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[TrackValidation] Components:7, Modules:7, InnerGauge:1.676m (1676mm), DoubleSpacing:5.30m, SleeperSpacing:0.60m, MissingMaterials:0, Scene:Assets/_Project/Scenes/Track_Test.unity
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+IndianRailSim.Editor.TrackSystemBuilder:ValidateAll (System.Collections.Generic.Dictionary`2<string, UnityEngine.GameObject>,System.Collections.Generic.Dictionary`2<string, UnityEngine.GameObject>) (at Assets/_Project/Scripts/Editor/TrackSystemBuilder.cs:406)
+IndianRailSim.Editor.TrackSystemBuilder:BuildAllAndValidate () (at Assets/_Project/Scripts/Editor/TrackSystemBuilder.cs:36)
+
+(Filename: Assets/_Project/Scripts/Editor/TrackSystemBuilder.cs Line: 406)
+
+Batchmode quit successfully invoked - shutting down!
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Lathish V P-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Lathish V P channel disconnected successfully.
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
